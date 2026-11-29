@@ -1,0 +1,8 @@
+section,topic,detail
+FACT,volume_and_gmv,"txns=1000, total_gmv_inr=2460211.00, median_amount_inr=2341.00"
+FACT,chargeback_rate,chargebacks=116/1000 (11.60%)
+FACT,settlement_lag_and_cb,"mean_lag_days=3.00, lag_gt_3d_share=31.40%, cb_lag_gt_3d=21.66% vs cb_lag_le_3d=7.00%"
+FACT,payment_rail_and_dispute_notes,"highest_cb_rail=CARD (16.81%), cb_with_note=0.00% vs cb_without_note=11.60%"
+HYPOTHESIS,relative_lag_and_amount_lift,Transactions with settlement lag above merchant baseline and dispute notes are hypothesized to show stronger predictive lift in Step 3 ML scoring.
+HYPOTHESIS,cohort_and_time_interactions,High-value or weekend transactions on slower settlement rails may form concentrated anomaly clusters worth testing via pre-outcome interaction features.
+BUSINESS_QUESTION,settlement_hold_and_triage_focus,"Which merchants combine elevated chargeback rates with >3-day settlement lag, and how should analyst queues prioritize high-INR exposure?"
