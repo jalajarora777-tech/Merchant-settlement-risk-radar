@@ -1,0 +1,1021 @@
+txn_id,customer_id,merchant_id,txn_date,settlement_date,customer_age,device_os,distance_km,amount_inr,payment_method,order_type,two_fa_verified,prior_disputes,status
+T0651,C285,M03,13-06-2026,16-06-2026,19,Android,1.6,1202, CARD ,Subscription,Yes,1,Settled
+T0224,C283,M08,28-02-2026,05-03-2026,38,Android,4.2,2817,UPI,Subscription,Yes,1,Settled
+T0712,C222,M05,17-04-2026,18-04-2026,19,Android,14.9,3037, Upi ,One-Time,No,0,Settled
+T0911,C382,M06,27-01-2026,07-02-2026,35,iOS,2.3,470,  upi,One-Time,Yes,1,Settled
+T0077,C239,M02,09-05-2026,12-05-2026,63,iOS,4,2084,  card,One-Time,Yes,2,Settled
+T0782,C168,M08,17-03-2026,21-03-2026,26,iOS,7.6,2713, CARD ,One-Time,Yes,0,Settled
+T0508,C316,M07,10-01-2026,12-01-2026,19,MacOS,4.8,2990,Netbanking ,One-Time,Yes,1,Settled
+T0446,C117,M05,09-04-2026,12-04-2026,44,Android,11.7,3863,Card,One-Time,No,0,Chargeback
+T0221,C431,M02,06-03-2026,17-03-2026,44,Windows,8.4,2994, Upi ,One-Time,Yes,2,Chargeback
+T0952,C184,M02,28-04-2026,01-05-2026,39,Android,6,2013,Netbanking ,One-Time,Yes,0,Settled
+T0997,C193,M05,05-01-2026,06-01-2026,38,Android,9.9,1898,Card,Subscription,Yes,1,
+T0519,C403,M01,06-01-2026,09-01-2026,37,Android,10.1,1864,Upi,Subscription,No,0,Settled
+T0617,C221,M06,29-03-2026,30-03-2026,45,Windows,23.5,1789,upi,One-Time,No,0,Settled
+T0670,C191,M03,27-02-2026,02-03-2026,42,Android,5.5,1247,UPI ,One-Time,Yes,1,Settled
+T0692,C258,M07,30-05-2026,01-06-2026,34,Android,3.3,3875,UPI,Subscription,Yes,0,Settled
+T0906,C423,M05,27-01-2026,30-01-2026,37,Android,2.8,2991,upi,One-Time,Yes,0,Settled
+T0298,C612,M06,09-01-2026,10-01-2026,32,iOS,1.8,2800,  netbanking,One-Time,Yes,0,Settled
+T0572,C459,M07,26-02-2026,07-03-2026,24,Windows,9.1,3277,Card,One-Time,Yes,1,Chargeback
+T0236,C458,M06,10-03-2026,11-03-2026,44,Android,8,2083,  upi,One-Time,Yes,5,Settled
+T0343,C286,M06,01-03-2026,03-03-2026,42,iOS,3.7,2594,UPI,One-Time,Yes,0,Settled
+T0435,C133,M01,07-03-2026,14-03-2026,43,iOS,8.7,4454,NetBanking,Subscription,Yes,0,Settled
+T0969,C474,M04,03-04-2026,07-04-2026,27,MacOS,1.9,2848,upi,One-Time,Yes,0,Settled
+T0878,C470,M03,17-05-2026,19-05-2026,42,Android,8.3,1074,upi,Subscription,No,0,Settled
+T0808,C390,M02,11-01-2026,14-01-2026,43,Android,8.8,610,  card,One-Time,Yes,1,Settled
+T0888,C118,M01,28-01-2026,30-01-2026,33,iOS,6.1,1370,UPI ,One-Time,Yes,3,Settled
+T0904,C476,M04,09-01-2026,13-01-2026,29,Android,7.2,2184, Upi ,Subscription,No,4,Chargeback
+T0213,C257,M02,20-02-2026,24-02-2026,46,Windows,5.6,3256,  card,Subscription,Yes,2,Settled
+T0721,C294,M04,04-06-2026,07-06-2026,50,Android,2.6,1633,  card,One-Time,Yes,0,Settled
+T0453,C470,M05,29-01-2026,01-02-2026,19,Android,3.9,1586,UPI ,One-Time,Yes,1,Settled
+T0090,C218,M04,15-03-2026,16-03-2026,37,Android,2.1,3172,  netbanking,One-Time,Yes,5,Chargeback
+T0771,C638,M02,12-02-2026,14-02-2026,19,iOS,12.8,3521,Upi,One-Time,No,1,Settled
+T0154,C374,M04,11-03-2026,12-03-2026,33,iOS,21.3,3428,UPI,One-Time,No,1,Settled
+T0634,C141,M03,15-04-2026,16-04-2026,48,Android,14.6,3004,UPI ,One-Time,Yes,1,Chargeback
+T0695,C435,M07,12-06-2026,21-06-2026,32,Windows,20.5,5200,Card ,Subscription,No,0,Settled
+T0884,C234,M04,18-04-2026,20-04-2026,34,Android,5.2,3937, Upi ,Subscription,Yes,1,Settled
+T0548,C373,M01,16-06-2026,18-06-2026,21,iOS,13.7,2314,UPI,One-Time,Yes,2,Settled
+T0284,C208,M02,01-04-2026,02-04-2026,27,Windows,6.4,2891,  netbanking,One-Time,Yes,0,Settled
+T0943,C168,M02,22-01-2026,26-01-2026,19,iOS,6.2,1340,  netbanking,One-Time,Yes,0,Settled
+T0366,C411,M03,15-02-2026,16-02-2026,35,Android,20,3127,Upi,One-Time,Yes,0,Settled
+T0483,C283,M05,24-03-2026,29-03-2026,43,iOS,9.5,3653,Netbanking ,Subscription,No,1,Settled
+T0448,C316,M05,09-03-2026,13-03-2026,39,Windows,1.3,3399, Upi ,One-Time,Yes,0,Chargeback
+T0507,C187,M03,12-02-2026,15-02-2026,38,Windows,5.5,2906,UPI,One-Time,Yes,0,Settled
+T0350,C565,M01,26-01-2026,27-01-2026,23,Windows,12.7,1382,Card ,One-Time,Yes,0,Settled
+T0998,C635,M05,12-04-2026,13-04-2026,65,iOS,15.2,1474,UPI,One-Time,Yes,0,
+T0172,C439,M04,26-02-2026,27-02-2026,52,Windows,2.9,2026,Upi,One-Time,Yes,2,Settled
+T0741,C303,M01,20-04-2026,21-04-2026,31,Android,17.5,3034,Card ,One-Time,Yes,2,Settled
+T0084,C180,M02,06-05-2026,08-05-2026,40,Windows,15.9,1470, CARD ,Subscription,Yes,1,Settled
+T0423,C298,M01,11-05-2026,12-05-2026,41,Android,9.4,2927,  upi,One-Time,Yes,2,Settled
+T0379,C200,M03,20-04-2026,22-04-2026,46,MacOS,9.2,3018,NetBanking,One-Time,No,0,Chargeback
+T0772,C327,M04,15-01-2026,21-01-2026,23,Android,3.5,1901,Card,One-Time,Yes,1,Settled
+T0252,C326,M07,13-01-2026,19-01-2026,31,Android,7.5,1881,Card,Subscription,Yes,0,Settled
+T0126,C307,M04,18-02-2026,19-02-2026,29,Android,14.1,1220,Card,Subscription,Yes,0,Settled
+T0739,C517,M03,12-04-2026,13-04-2026,,iOS,1.7,3431,Upi,One-Time,No,2,Settled
+T0310,C232,M01,14-03-2026,20-03-2026,46,Windows,6.3,2981,Card ,One-Time,No,0,Chargeback
+T0894,C104,M01,08-02-2026,09-02-2026,20,Android,3.5,1472,  card,Subscription,Yes,0,Settled
+T0218,C207,M01,31-05-2026,02-06-2026,42,Android,14.5,2425, Upi ,Subscription,Yes,0,Settled
+T0973,C460,M01,13-06-2026,14-06-2026,42,Android,,1802, NETBANKING ,One-Time,Yes,0,Settled
+T0432,C621,M06,09-01-2026,12-01-2026,39,iOS,2,2837,  netbanking,One-Time,No,0,Settled
+T0344,C501,M05,25-04-2026,01-05-2026,,Windows,11.5,2973,UPI,One-Time,No,0,Settled
+T0614,C156,M08,17-01-2026,18-01-2026,43,Android,10.1,2722,Upi,One-Time,No,0,Settled
+T0672,C124,M04,03-06-2026,04-06-2026,31,Windows,4.3,2550,  upi,Subscription,No,2,Settled
+T0436,C581,M02,27-03-2026,29-03-2026,26,Android,7.9,2159,card,One-Time,Yes,0,Settled
+T0461,C111,M04,05-03-2026,11-03-2026,28,Android,7.5,1873,  netbanking,One-Time,Yes,0,Settled
+T0303,C492,M04,26-02-2026,01-03-2026,34,Android,1.3,2200,  card,Subscription,Yes,1,Settled
+T0002,C127,M03,19-04-2026,28-04-2026,34,Android,2.1,2343,Card ,One-Time,No,1,Chargeback
+T0621,C518,M06,01-06-2026,05-06-2026,21,Android,15,3397,Card,One-Time,Yes,0,Settled
+T0753,C252,M02,13-06-2026,15-06-2026,42,Android,8,2357,Netbanking ,One-Time,No,0,Settled
+T0514,C264,M02,17-04-2026,22-04-2026,39,Windows,,1417,  upi,One-Time,No,0,Settled
+T0398,C359,M02,25-01-2026,27-01-2026,44,Android,2,2125,NetBanking,Subscription,Yes,0,Settled
+T0941,C509,M02,26-02-2026,02-03-2026,58,Android,4.2,2224,UPI,One-Time,No,2,Chargeback
+T0129,C543,M01,19-02-2026,21-02-2026,44,iOS,7.9,2599,card,One-Time,Yes,4,Settled
+T0053,C445,M06,16-01-2026,20-01-2026,27,Windows,4.6,2312,  netbanking,One-Time,Yes,0,Settled
+T0369,C519,M03,05-02-2026,09-02-2026,34,Android,6.8,2115,UPI,One-Time,Yes,1,Settled
+T0796,C111,M03,22-02-2026,24-02-2026,26,Android,5.5,3029,  upi,One-Time,Yes,1,Settled
+T0231,C570,M01,03-05-2026,07-05-2026,31,Android,7.7,2052, CARD ,One-Time,No,0,Settled
+T0404,C359,M01,10-03-2026,15-03-2026,43,iOS,7.9,2843,card,Subscription,Yes,4,Settled
+T0922,C359,M07,21-05-2026,24-05-2026,34,Windows,3.3,2855,card,One-Time,No,1,Chargeback
+T0386,C138,M08,16-01-2026,18-01-2026,34,Android,12.3,2912, Upi ,One-Time,No,0,Settled
+T0123,C196,M01,31-01-2026,01-02-2026,38,iOS,3.8,3785,  card,One-Time,Yes,0,Settled
+T0304,C408,M04,18-05-2026,23-05-2026,43,MacOS,12,1982,UPI ,One-Time,Yes,1,Settled
+T0556,C560,M02,21-06-2026,23-06-2026,35,Android,24.7,3262,upi,One-Time,Yes,2,Settled
+T0116,C479,M07,17-05-2026,23-05-2026,42,Android,3.5,2990,UPI,One-Time,Yes,0,Settled
+T0610,C174,M03,02-03-2026,08-03-2026,31,Android,8.3,1350,upi,One-Time,Yes,0,Settled
+T0530,C416,M03,22-01-2026,24-01-2026,34,Android,21.3,2976,UPI,One-Time,Yes,1,Settled
+T0850,C331,M08,23-01-2026,25-01-2026,36,Android,5.5,1953,upi,One-Time,Yes,0,Settled
+T0780,C328,M07,17-03-2026,20-03-2026,40,Android,18.5,2147,card,One-Time,No,0,Settled
+T0799,C607,M06,10-03-2026,14-03-2026,28,iOS,7.7,2064,Netbanking ,Subscription,Yes,1,Settled
+T0902,C424,M02,11-02-2026,22-02-2026,49,Android,4.4,2818,  netbanking,One-Time,Yes,0,Settled
+T0097,C524,M03,23-03-2026,25-03-2026,,Android,7.8,2217, CARD ,One-Time,No,1,Settled
+T0797,C338,M01,02-04-2026,03-04-2026,25,MacOS,13.4,2010,card,One-Time,Yes,1,Settled
+T0140,C390,M01,03-05-2026,05-05-2026,28,MacOS,5.1,1869,Card ,Subscription,No,3,Chargeback
+T0557,C159,M02,27-02-2026,03-03-2026,46,Android,4.1,1674,  card,One-Time,No,0,Settled
+T0136,C286,M01,05-02-2026,06-02-2026,29,MacOS,10.9,2906,Card ,One-Time,No,0,Settled
+T0253,C560,M04,14-06-2026,15-06-2026,29,Windows,7.1,2714,  netbanking,Subscription,Yes,0,Settled
+T0518,C283,M06,05-06-2026,12-06-2026,38,iOS,13.2,3038,Netbanking ,One-Time,Yes,0,Chargeback
+T0276,C371,M03,01-05-2026,03-05-2026,45,MacOS,2.4,1313,UPI,Subscription,No,0,Settled
+T0128,C106,M01,25-01-2026,29-01-2026,37,Windows,6.8,3433,  netbanking,One-Time,No,0,Settled
+T0281,C174,M01,05-01-2026,06-01-2026,44,iOS,5.2,837, CARD ,One-Time,No,0,Settled
+T0131,C273,M02,19-02-2026,20-02-2026,42,Android,13.4,1290, NETBANKING ,One-Time,Yes,0,Settled
+T0650,C523,M01,07-01-2026,09-01-2026,49,iOS,22.9,2206,Card ,One-Time,Yes,0,Settled
+T0528,C488,M08,19-04-2026,20-04-2026,20,Windows,8.1,3015,Card,One-Time,Yes,0,Settled
+T0059,C493,M01,22-06-2026,23-06-2026,38,Windows,15,1387,Upi,One-Time,Yes,0,Settled
+T0226,C191,M08,20-05-2026,24-05-2026,30,iOS,20.1,344,Upi,One-Time,No,1,Settled
+T0431,C191,M08,03-04-2026,04-04-2026,34,Windows,10.2,1012,netbanking,One-Time,Yes,2,Settled
+T0041,C456,M03,23-02-2026,24-02-2026,35,MacOS,9.4,3155,Upi,One-Time,Yes,0,Settled
+T0921,C532,M01,30-03-2026,31-03-2026,36,iOS,2.4,1851,UPI ,One-Time,Yes,1,Settled
+T0314,C373,M03,12-05-2026,15-05-2026,24,iOS,14.1,3208,card,One-Time,Yes,0,Settled
+T0722,C453,M03,20-05-2026,24-05-2026,37,Android,14.9,2064,Card,One-Time,Yes,1,Settled
+T0819,C358,M05,04-05-2026,06-05-2026,46,Android,8.5,1650,card,Subscription,Yes,0,Settled
+T0368,C158,M05,12-05-2026,14-05-2026,50,iOS,5,2438,Card,Subscription,Yes,0,Settled
+T0055,C524,M05,22-06-2026,24-06-2026,39,Windows,4.7,2488,upi,One-Time,No,0,Settled
+T0420,C256,M07,09-05-2026,12-05-2026,40,Android,23.5,3524,upi,One-Time,Yes,1,Settled
+T0503,C563,M08,01-02-2026,05-02-2026,24,Android,13.2,2928,  card,One-Time,Yes,0,Settled
+T0161,C401,M01,03-05-2026,05-05-2026,40,Android,27.3,1717,  upi,One-Time,No,3,Settled
+T0812,C189,M01,28-01-2026,01-02-2026,29,Android,6.7,2337, CARD ,One-Time,Yes,0,Settled
+T0867,C324,M07,31-05-2026,05-06-2026,46,iOS,13.3,1865,card,One-Time,No,2,Chargeback
+T0058,C556,M04,08-01-2026,10-01-2026,24,Android,6.9,1013, CARD ,One-Time,Yes,0,Settled
+T0826,C617,M01,19-06-2026,30-06-2026,41,iOS,4.7,1740, Upi ,One-Time,Yes,0,Settled
+T0603,C460,M07,20-02-2026,22-02-2026,56,Windows,8.8,2296,  upi,One-Time,No,1,Settled
+T0955,C203,M08,22-05-2026,26-05-2026,38,Android,11.2,1852,card,One-Time,Yes,2,Settled
+T0563,C598,M07,17-06-2026,20-06-2026,61,Android,5.1,50640, Upi ,One-Time,Yes,1,Settled
+T0494,C544,M03,06-02-2026,10-02-2026,28,Windows,7.6,3669,UPI ,One-Time,No,1,Settled
+T0313,C423,M02,11-02-2026,13-02-2026,43,iOS,3.8,4112,UPI,One-Time,No,0,Settled
+T0085,C111,M01,14-04-2026,16-04-2026,55,Android,3.2,1119,UPI ,One-Time,Yes,1,Settled
+T0447,C619,M08,28-01-2026,31-01-2026,28,Windows,11.2,1824,upi,One-Time,No,0,Settled
+T0677,C330,M08,11-01-2026,12-01-2026,23,Windows,15.3,2813, Upi ,One-Time,No,0,Settled
+T0792,C441,M03,08-01-2026,11-01-2026,52,Android,11.9,1942, CARD ,One-Time,Yes,0,Settled
+T0163,C645,M02,18-06-2026,22-06-2026,38,iOS,4.6,1677,card,Subscription,No,0,Settled
+T0451,C568,M01,24-01-2026,25-01-2026,29,iOS,,2216,Card,One-Time,Yes,1,Settled
+T0980,C241,M02,25-03-2026,26-03-2026,42,Android,7.1,3346,Card,One-Time,Yes,0,Settled
+T0581,C425,M04,12-04-2026,19-04-2026,52,iOS,15.7,2922,Upi,One-Time,Yes,0,Settled
+T0223,C576,M05,07-01-2026,09-01-2026,44,Android,12,3900,UPI,Subscription,Yes,0,Settled
+T0348,C465,M02,30-01-2026,01-02-2026,51,Android,22.4,1856,upi,One-Time,No,0,Settled
+T0748,C522,M03,08-01-2026,09-01-2026,54,Android,26.7,4278,Card ,One-Time,Yes,0,Settled
+T0024,C524,M07,22-03-2026,23-03-2026,47,Android,8,2857,Card,One-Time,Yes,1,Settled
+T0745,C423,M04,19-05-2026,22-05-2026,34,Android,10.1,3080,upi,Subscription,Yes,0,Settled
+T0577,C423,M07,20-05-2026,21-05-2026,38,Android,1.7,2121,  upi,Subscription,Yes,0,Settled
+T0990,C200,M06,22-04-2026,24-04-2026,19,iOS,23.1,4416,Card ,One-Time,No,0,Settled
+T0100,C601,M08,23-01-2026,26-01-2026,60,iOS,8,478,UPI,Subscription,Yes,2,Settled
+T0995,C211,M04,23-01-2026,N/A,35,Android,8.3,1946,UPI,Subscription,Yes,0,Settled
+T0838,C435,M08,01-06-2026,03-06-2026,21,iOS,16.5,1688,Card,One-Time,No,0,Settled
+T0463,C379,M08,02-01-2026,08-01-2026,24,iOS,8.5,2357, CARD ,One-Time,Yes,2,Chargeback
+T0657,C348,M07,28-02-2026,02-03-2026,29,Android,7.5,1912,Card,Subscription,No,0,Settled
+T0238,C168,M06,24-06-2026,28-06-2026,36,Android,11.3,2720,netbanking,Subscription,Yes,2,Settled
+T0260,C117,M05,04-06-2026,08-06-2026,44,iOS,4.8,1137,  upi,One-Time,Yes,0,Settled
+T0181,C277,M07,22-05-2026,27-05-2026,32,Android,4.4,1830,UPI,One-Time,Yes,0,Settled
+T0608,C242,M01,26-02-2026,01-03-2026,44,iOS,3.1,2407, CARD ,One-Time,Yes,5,Chargeback
+T0177,C236,M03,19-03-2026,22-03-2026,50,Android,3.4,1633,Upi,One-Time,Yes,2,Settled
+T0558,C144,M04,29-03-2026,01-04-2026,39,MacOS,8.6,2417,  upi,One-Time,Yes,0,Settled
+T0359,C136,M04,08-01-2026,15-01-2026,26,Android,7.1,3204, Upi ,One-Time,Yes,0,Settled
+T0070,C453,M03,26-04-2026,27-04-2026,38,Windows,10.6,1837, CARD ,One-Time,No,0,Settled
+T0414,C569,M07,08-02-2026,09-02-2026,36,Android,9.2,2109,UPI,Subscription,Yes,0,Settled
+T0848,C442,M05,15-06-2026,20-06-2026,35,iOS,4.6,1652,card,Subscription,Yes,0,Settled
+T0549,C644,M06,16-01-2026,18-01-2026,46,iOS,15.5,1226,netbanking,One-Time,No,0,Settled
+T0403,C166,M06,10-06-2026,11-06-2026,44,Android,1.1,1334,  netbanking,One-Time,Yes,0,Settled
+T0813,C207,M08,07-05-2026,08-05-2026,29,Android,6,3002,UPI ,One-Time,Yes,0,Settled
+T0496,C295,M04,15-03-2026,20-03-2026,19,Android,7.8,1428,upi,One-Time,Yes,0,Settled
+T0965,C388,M08,24-05-2026,27-05-2026,56,iOS,12.9,1202,  netbanking,One-Time,Yes,0,Settled
+T0134,C340,M03,09-06-2026,20-06-2026,40,Android,6.1,626,UPI,One-Time,Yes,1,Settled
+T0629,C349,M04,03-04-2026,06-04-2026,,Android,8.7,2584,UPI ,Subscription,Yes,2,Settled
+T0723,C624,M01,08-02-2026,10-02-2026,60,Android,20.7,1932,  card,One-Time,No,0,Settled
+T0043,C645,M05,26-04-2026,28-04-2026,40,iOS,10.2,2187,upi,One-Time,No,0,Settled
+T0169,C580,M03,29-05-2026,30-05-2026,40,Android,11.2,1018,netbanking,One-Time,Yes,2,Settled
+T0087,C603,M06,07-05-2026,10-05-2026,53,iOS,1.2,1681,netbanking,One-Time,Yes,0,Settled
+T0744,C227,M01,07-03-2026,08-03-2026,54,iOS,3.4,1965,  upi,One-Time,Yes,1,Settled
+T0875,C384,M05,07-05-2026,08-05-2026,43,Android,12,3641,Upi,One-Time,Yes,0,Settled
+T0320,C386,M08,06-06-2026,09-06-2026,20,Android,6.5,2610,Upi,Subscription,Yes,0,Settled
+T0249,C412,M03,20-02-2026,21-02-2026,28,Windows,5,1406,Upi,One-Time,Yes,2,Settled
+T0835,C413,M06,04-02-2026,10-02-2026,55,iOS,14.4,2205,  upi,One-Time,No,0,Settled
+T0910,C483,M02,04-02-2026,07-02-2026,32,iOS,11.7,2577,  netbanking,Subscription,No,1,Settled
+T0157,C517,M02,06-04-2026,07-04-2026,35,iOS,15.2,2472,UPI ,One-Time,Yes,0,Settled
+T0517,C118,M03,21-05-2026,23-05-2026,52,Android,7.6,1124,upi,Subscription,Yes,1,Settled
+T0323,C232,M03,10-04-2026,12-04-2026,31,Android,4.9,2420, Upi ,One-Time,Yes,1,Settled
+T0018,C286,M01,23-06-2026,25-06-2026,30,Windows,6.9,2854, Upi ,Subscription,No,0,Chargeback
+T0455,C113,M01,20-03-2026,21-03-2026,32,Android,31.4,2186,  upi,One-Time,No,2,Chargeback
+T0044,C403,M03,15-04-2026,16-04-2026,56,iOS,6.4,2554,netbanking,Subscription,Yes,2,Settled
+T0013,C642,M05,20-02-2026,23-02-2026,59,Android,11.2,2001,upi,One-Time,Yes,0,Settled
+T0597,C184,M05,17-02-2026,18-02-2026,45,Windows,4.3,1692,upi,One-Time,No,3,Settled
+T0585,C148,M08,18-03-2026,20-03-2026,41,iOS,8.4,2868,UPI,One-Time,Yes,0,Settled
+T0285,C307,M04,19-01-2026,24-01-2026,30,Windows,14.6,2028,netbanking,Subscription,Yes,0,Settled
+T0868,C607,M06,09-03-2026,10-03-2026,33,Windows,4.8,1540,upi,One-Time,Yes,2,Settled
+T0117,C389,M06,14-06-2026,15-06-2026,19,iOS,2.1,1716,UPI ,One-Time,Yes,0,Settled
+T0798,C237,M02,08-06-2026,10-06-2026,135,Windows,6.1,2628,  card,One-Time,Yes,0,Settled
+T0009,C605,M01,06-02-2026,10-02-2026,59,Android,2.8,3569,UPI ,One-Time,No,1,Settled
+T0827,C318,M05,20-02-2026,21-02-2026,41,iOS,4.7,3280, Upi ,One-Time,Yes,1,Settled
+T0459,C407,M06,28-05-2026,29-05-2026,19,Windows,,2556,card,One-Time,Yes,1,Settled
+T0142,C306,M04,16-06-2026,18-06-2026,40,iOS,5,1239,Netbanking ,One-Time,Yes,3,Settled
+T0816,C402,M07,10-06-2026,17-06-2026,43,Android,4.2,2008,UPI,One-Time,Yes,0,Settled
+T0731,C204,M03,12-01-2026,13-01-2026,37,Android,3.7,1870,upi,One-Time,Yes,0,Settled
+T0045,C453,M07,13-01-2026,14-01-2026,8,Windows,7,2280, Upi ,Subscription,Yes,4,Settled
+T0201,C187,M06,03-05-2026,04-05-2026,50,Windows,13.3,355,Card,Subscription,Yes,0,Settled
+T0419,C465,M02,14-02-2026,15-02-2026,35,Android,11.8,2469,NetBanking,Subscription,Yes,3,Chargeback
+T0334,C517,M07,10-01-2026,12-01-2026,50,Windows,13.5,3717,upi,One-Time,Yes,4,Chargeback
+T0425,C508,M05,09-03-2026,15-03-2026,39,Android,6.3,1887,Netbanking ,One-Time,Yes,1,Settled
+T0665,C414,M03,21-03-2026,22-03-2026,25,Android,9.2,654,UPI ,One-Time,Yes,1,Settled
+T0766,C337,M01,12-03-2026,15-03-2026,19,Android,10.5,1293, CARD ,One-Time,Yes,0,Settled
+T0056,C622,M06,29-05-2026,03-06-2026,40,Android,5.7,1257, CARD ,One-Time,Yes,0,Settled
+T0561,C323,M01,20-02-2026,21-02-2026,23,Android,18,993, Upi ,One-Time,Yes,0,Settled
+T0674,C580,M05,07-03-2026,09-03-2026,42,iOS,8.7,2274,UPI,One-Time,Yes,1,Settled
+T0823,C325,M02,23-06-2026,25-06-2026,53,iOS,37.4,1885,  card,Subscription,Yes,0,Chargeback
+T0775,C218,M01,23-06-2026,25-06-2026,45,MacOS,6.5,3660, Upi ,One-Time,Yes,0,Settled
+T0185,C499,M06,17-06-2026,22-06-2026,28,Android,10.3,3626,UPI,One-Time,No,0,Settled
+T0394,C346,M05,11-03-2026,14-03-2026,43,Windows,10.1,3512,Upi,One-Time,No,0,Settled
+T0250,C622,M03,21-06-2026,26-06-2026,43,Android,6.7,799,UPI,One-Time,Yes,0,Settled
+T0854,C612,M07,06-04-2026,09-04-2026,36,Android,16.7,3301, Upi ,Subscription,Yes,0,Chargeback
+T0918,C585,M01,20-04-2026,24-04-2026,49,Android,6.3,561,  card,One-Time,Yes,0,Settled
+T0552,C223,M01,22-05-2026,29-05-2026,54,iOS,3.7,2763,UPI,Subscription,Yes,0,Settled
+T0241,C503,M07,15-06-2026,16-06-2026,41,Windows,16,2272,NetBanking,One-Time,Yes,0,Settled
+T0526,C391,M03,21-01-2026,22-01-2026,59,iOS,6.9,2840,card,Subscription,Yes,0,Settled
+T0049,C473,M05,02-04-2026,06-04-2026,46,iOS,7.4,1401,netbanking,One-Time,No,1,Settled
+T0687,C240,M03,12-02-2026,13-02-2026,32,Android,4.6,2965,Card ,Subscription,Yes,2,Settled
+T0384,C592,M04,21-01-2026,23-01-2026,23,Android,8,2508,card,One-Time,Yes,0,Settled
+T0769,C103,M01,14-03-2026,17-03-2026,44,iOS,6.5,2323,Card ,One-Time,Yes,3,Chargeback
+T0667,C538,M06,10-04-2026,11-04-2026,47,Windows,6.9,1689,UPI ,Subscription,Yes,0,Settled
+T0088,C401,M04,08-06-2026,11-06-2026,45,Android,13.6,2595,card,One-Time,Yes,1,Settled
+T0194,C406,M07,14-05-2026,19-05-2026,53,iOS,4.5,1248, CARD ,One-Time,No,0,Settled
+T0006,C206,M08,19-05-2026,20-05-2026,25,MacOS,3.8,250,UPI,Subscription,Yes,0,Settled
+T0005,C306,M01,22-04-2026,24-04-2026,38,MacOS,12.3,2116,Card,One-Time,Yes,2,Chargeback
+T0664,C280,M01,23-03-2026,27-03-2026,46,Android,15.2,1710,Card,One-Time,Yes,5,Chargeback
+T0749,C495,M06,12-04-2026,19-04-2026,41,Android,20.6,1491,card,One-Time,Yes,0,Settled
+T0415,C250,M01,24-03-2026,25-03-2026,31,Windows,5.2,3991,Card ,One-Time,Yes,0,Settled
+T0396,C319,M04,23-06-2026,25-06-2026,33,iOS,12.5,2439, CARD ,One-Time,Yes,0,Settled
+T0338,C574,M06,18-03-2026,20-03-2026,50,iOS,10.8,2470, Upi ,One-Time,No,0,Settled
+T0707,C556,M06,12-02-2026,15-02-2026,38,Android,7.4,3120,  upi,One-Time,Yes,0,Settled
+T0899,C432,M02,02-06-2026,03-06-2026,30,Android,15.7,1831,UPI,One-Time,Yes,0,Settled
+T0767,C209,M02,09-02-2026,13-02-2026,40,iOS,2.2,4155, Upi ,One-Time,Yes,0,Settled
+T0192,C108,M02,11-05-2026,15-05-2026,58,iOS,9.9,2015,Card,One-Time,Yes,0,Settled
+T0688,C339,M08,18-06-2026,20-06-2026,37,Android,7.9,4033,Card,One-Time,Yes,4,Settled
+T0895,C580,M06,09-03-2026,13-03-2026,26,Android,13.5,3425,UPI,One-Time,Yes,0,Settled
+T0297,C421,M08,06-02-2026,10-02-2026,33,Android,16.6,5200,  upi,One-Time,Yes,0,Chargeback
+T0315,C558,M03,06-05-2026,09-05-2026,51,iOS,12.4,2601,Upi,One-Time,No,0,Settled
+T0869,C316,M01,18-02-2026,21-02-2026,23,Android,6.6,1864,Upi,One-Time,No,0,Chargeback
+T0809,C395,M04,01-01-2026,03-01-2026,45,MacOS,,250,upi,One-Time,Yes,1,Settled
+T0575,C437,M07,21-06-2026,22-06-2026,36,iOS,3.4,2183, CARD ,One-Time,No,2,Settled
+T0175,C163,M02,04-05-2026,05-05-2026,19,Android,2.8,3804,UPI ,One-Time,No,0,Settled
+T0247,C615,M05,03-06-2026,04-06-2026,41,Android,2.8,3196,netbanking,One-Time,No,0,Settled
+T0742,C423,M01,27-04-2026,01-05-2026,35,Windows,6.5,703,  netbanking,One-Time,No,2,Settled
+T0741,C303,M01,20-04-2026,21-04-2026,31,Android,17.5,3034,Card ,One-Time,Yes,2,Settled
+T0531,C644,M05,04-02-2026,06-02-2026,39,Android,11.6,1089,card,One-Time,Yes,0,Settled
+T0299,C595,M06,06-03-2026,07-03-2026,51,Android,17.9,1089,  netbanking,One-Time,No,0,Settled
+T0080,C228,M06,12-03-2026,16-03-2026,36,Android,7.8,1049,upi,One-Time,No,0,Settled
+T0502,C507,M07,31-05-2026,01-06-2026,21,Windows,3.9,2450,Card ,One-Time,Yes,5,Settled
+T0145,C344,M04,11-05-2026,13-05-2026,44,Windows,1.6,1343,Netbanking ,One-Time,Yes,0,Settled
+T0327,C237,M06,27-02-2026,01-03-2026,22,Windows,8.3,1101,Card ,Subscription,Yes,0,Settled
+T0615,C150,M02,23-02-2026,24-02-2026,37,Android,3.2,3796,upi,Subscription,Yes,0,Settled
+T0081,C274,M05,06-06-2026,08-06-2026,41,Windows,5.7,2210,Upi,One-Time,Yes,0,Settled
+T0040,C586,M05,22-03-2026,26-03-2026,38,Windows,5.8,2181, Upi ,Subscription,Yes,3,Settled
+T0900,C132,M04,21-06-2026,22-06-2026,36,Windows,25.4,2940, Upi ,One-Time,Yes,0,Settled
+T0756,C548,M02,25-01-2026,27-01-2026,28,Android,21.2,1371,  upi,One-Time,Yes,0,Settled
+T0527,C241,M08,22-03-2026,24-03-2026,47,iOS,22.4,3682,card,One-Time,Yes,2,Settled
+T0337,C257,M01,16-01-2026,18-01-2026,25,iOS,7,2988,Upi,One-Time,Yes,0,Settled
+T0564,C578,M05,08-03-2026,09-03-2026,53,iOS,4.3,2141,Card ,One-Time,No,1,Settled
+T0481,C628,M03,01-03-2026,02-03-2026,31,Android,11.6,3791,  card,One-Time,Yes,0,Settled
+T0880,C350,M05,20-03-2026,23-03-2026,28,iOS,7.1,2562,upi,Subscription,Yes,0,Settled
+T0064,C617,M06,12-05-2026,14-05-2026,54,Android,1.5,3122, Upi ,One-Time,Yes,0,Settled
+T0913,C417,M07,05-03-2026,06-03-2026,30,iOS,13.5,2696,Upi,Subscription,No,0,Settled
+T0385,C434,M03,13-05-2026,18-05-2026,50,Android,33.2,1200,Card,One-Time,Yes,1,Chargeback
+T0509,C384,M04,02-04-2026,03-04-2026,19,Android,6.3,3702,Card ,One-Time,No,2,Settled
+T0881,C281,M03,03-02-2026,06-02-2026,53,Android,19.1,2922,UPI,One-Time,Yes,1,Settled
+T0036,C128,M02,25-02-2026,27-02-2026,34,Android,16.9,1938,upi,One-Time,Yes,0,Settled
+T0866,C131,M07,21-03-2026,22-03-2026,48,Android,10.3,1296,Card,One-Time,Yes,5,Chargeback
+T0584,C344,M03,13-03-2026,14-03-2026,46,iOS,2.4,1026, Upi ,One-Time,Yes,0,Settled
+T0054,C475,M05,29-04-2026,04-05-2026,44,Android,9.4,1592,Netbanking ,One-Time,No,0,Settled
+T0536,C196,M02,24-05-2026,27-05-2026,35,Android,35.9,621,UPI,One-Time,Yes,0,Settled
+T0098,C444,M01,19-03-2026,21-03-2026,52,iOS,10.5,2314,UPI,One-Time,No,0,Settled
+T0858,C648,M07,07-06-2026,11-06-2026,33,Android,5.5,3021,UPI,One-Time,Yes,2,Settled
+T0931,C185,M02,20-01-2026,21-01-2026,29,Windows,4.9,2170,card,Subscription,No,0,Settled
+T0290,C596,M01,20-06-2026,23-06-2026,39,Android,2,2541,Card,One-Time,Yes,0,Settled
+T0679,C344,M01,28-04-2026,30-04-2026,61,Android,15,250,UPI,One-Time,Yes,0,Settled
+T0909,C288,M02,26-01-2026,27-01-2026,35,Android,11.4,1746, CARD ,One-Time,No,0,Settled
+T0606,C382,M06,08-04-2026,10-04-2026,44,Android,12.1,3585,upi,One-Time,Yes,0,Settled
+T0225,C212,M02,21-03-2026,23-03-2026,43,Android,15,3289,  upi,One-Time,Yes,0,Settled
+T0312,C145,M03,26-02-2026,01-03-2026,49,Android,9.5,2528,  upi,One-Time,Yes,2,Settled
+T0450,C578,M05,17-02-2026,21-02-2026,47,iOS,10.3,1592,  upi,One-Time,No,0,Settled
+T0580,C139,M03,14-04-2026,16-04-2026,49,Android,15.3,2258,UPI ,One-Time,Yes,0,Settled
+T0293,C600,M08,21-02-2026,23-02-2026,50,Windows,4.9,2066,upi,One-Time,Yes,0,Settled
+T0686,C428,M03,04-04-2026,06-04-2026,29,Android,7.7,2800,  upi,One-Time,Yes,0,Settled
+T0034,C321,M03,11-06-2026,12-06-2026,19,Android,9,3122,netbanking,One-Time,Yes,3,Settled
+T0779,C328,M06,04-03-2026,05-03-2026,44,iOS,1.8,3111,  card,One-Time,No,0,Settled
+T0319,C484,M02,08-02-2026,12-02-2026,39,Android,3.4,2314, CARD ,One-Time,Yes,0,Settled
+T0986,C255,M08,14-04-2026,16-04-2026,35,iOS,14.4,2219,Card,One-Time,Yes,0,Settled
+T0800,C165,M05,08-01-2026,09-01-2026,30,MacOS,8.6,3216,  netbanking,One-Time,Yes,1,Settled
+T0539,C573,M02,26-01-2026,27-01-2026,39,Windows,11.7,2334,UPI ,One-Time,Yes,0,Settled
+T0061,C564,M05,20-02-2026,22-02-2026,30,Android,8.7,1704, NETBANKING ,Subscription,Yes,0,Settled
+T0010,C619,M04,11-06-2026,13-06-2026,38,Android,2.4,4193,netbanking,One-Time,Yes,0,Settled
+T0445,C398,M02,02-03-2026,04-03-2026,40,Android,13.1,2023, Upi ,Subscription,Yes,0,Settled
+T0992,C126,M05,20-03-2026,2026-02-30,35,Windows,7.3,3515,Card ,One-Time,No,1,Settled
+T0776,C274,M07,02-06-2026,06-06-2026,30,iOS,4.7,3191,Upi,One-Time,Yes,0,Settled
+T0004,C178,M05,12-05-2026,18-05-2026,51,MacOS,1.8,3001, CARD ,Subscription,Yes,3,Chargeback
+T0925,C491,M02,25-04-2026,02-05-2026,41,Android,16.8,2926,upi,Subscription,Yes,1,Settled
+T0092,C189,M05,24-04-2026,28-04-2026,33,iOS,3,2580, Upi ,One-Time,No,1,Chargeback
+T0654,C370,M02,09-04-2026,13-04-2026,36,Android,8.3,3833,  card,Subscription,Yes,2,Settled
+T0243,C372,M02,05-01-2026,10-01-2026,42,Android,9.8,3225,Card ,One-Time,Yes,1,Chargeback
+T0838,C435,M08,01-06-2026,03-06-2026,21,iOS,16.5,1688,Card,One-Time,No,0,Settled
+T0958,C602,M04,07-05-2026,08-05-2026,25,iOS,4.2,1574,card,One-Time,Yes,5,Chargeback
+T0571,C340,M03,25-04-2026,27-04-2026,44,iOS,9.2,1953,Card ,One-Time,No,0,Settled
+T0636,C506,M01,28-04-2026,29-04-2026,47,Android,13.2,2572,upi,Subscription,No,0,Settled
+T0685,C521,M05,07-02-2026,09-02-2026,40,Android,8,1963, CARD ,One-Time,No,0,Settled
+T0627,C418,M06,04-04-2026,07-04-2026,37,Android,18,2542,  netbanking,Subscription,No,0,Settled
+T0184,C122,M03,09-06-2026,10-06-2026,,iOS,1.1,3817,  netbanking,One-Time,Yes,1,Settled
+T0975,C601,M03,18-02-2026,20-02-2026,42,iOS,10,3016,Netbanking ,One-Time,Yes,1,Settled
+T0817,C269,M07,02-06-2026,06-06-2026,41,Android,15.2,2432,upi,One-Time,Yes,3,Settled
+T0917,C494,M01,26-04-2026,30-04-2026,35,Android,5.3,1885,UPI ,One-Time,Yes,3,Settled
+T0239,C550,M01,20-02-2026,23-02-2026,71,Android,10.3,3566, CARD ,Subscription,Yes,1,Settled
+T0008,C305,M06,07-02-2026,10-02-2026,33,Android,27.8,3609,  upi,One-Time,Yes,4,Settled
+T0050,C374,M01,01-03-2026,02-03-2026,35,Android,16.2,2044, Upi ,One-Time,Yes,2,Settled
+T0093,C319,M03,12-03-2026,17-03-2026,30,iOS,4,3769,  upi,Subscription,Yes,2,Settled
+T0920,C466,M04,05-02-2026,10-02-2026,37,iOS,4.1,1495, CARD ,One-Time,Yes,2,Chargeback
+T0351,C136,M05,12-01-2026,13-01-2026,49,Android,11.5,3365,card,One-Time,Yes,1,Settled
+T0543,C197,M07,06-02-2026,08-02-2026,34,iOS,3,3436,Card,One-Time,Yes,1,Settled
+T0800,C165,M05,08-01-2026,09-01-2026,30,MacOS,8.6,3216,  netbanking,One-Time,Yes,1,Settled
+T0472,C634,M04,05-06-2026,08-06-2026,38,Android,3.4,2568,netbanking,One-Time,Yes,0,Settled
+T0891,C527,M03,19-02-2026,20-02-2026,46,iOS,5,1495,Card ,One-Time,Yes,4,Chargeback
+T0167,C240,M07,31-01-2026,01-02-2026,12,iOS,7.8,2083,UPI,One-Time,No,0,Settled
+T0876,C393,M07,14-01-2026,19-01-2026,37,iOS,7.5,3465,netbanking,One-Time,No,1,Chargeback
+T0296,C225,M07,16-03-2026,17-03-2026,49,Android,12.8,1870,  card,One-Time,Yes,0,Settled
+T0865,C426,M01,21-03-2026,22-03-2026,43,Windows,4.7,4068, CARD ,One-Time,Yes,4,Chargeback
+T0768,C511,M01,22-05-2026,24-05-2026,43,Android,7.8,2384,Card,One-Time,Yes,0,Settled
+T0153,C233,M01,01-04-2026,07-04-2026,25,Windows,7.5,3061,Card,One-Time,Yes,0,Settled
+T0244,C148,M04,15-03-2026,16-03-2026,47,iOS,9,2317,upi,One-Time,No,0,Settled
+T0067,C130,M04,21-03-2026,23-03-2026,38,iOS,5.3,2450,UPI ,One-Time,Yes,0,Settled
+T0684,C255,M04,28-03-2026,30-03-2026,27,Windows,8,3815,upi,One-Time,No,0,Settled
+T0736,C341,M05,23-03-2026,25-03-2026,41,Android,15.2,2379,UPI,Subscription,No,0,Settled
+T0788,C611,M03,23-06-2026,27-06-2026,46,Android,,2112,Netbanking ,One-Time,No,1,Settled
+T0263,C354,M03,21-03-2026,24-03-2026,42,Android,15,2223, Upi ,One-Time,No,0,Settled
+T0207,C610,M01,23-02-2026,01-03-2026,29,iOS,2,2660,  netbanking,One-Time,Yes,1,Settled
+T0804,C251,M05,27-05-2026,28-05-2026,36,Android,8.3,3564,Netbanking ,Subscription,No,0,Settled
+T0251,C339,M05,21-04-2026,25-04-2026,37,Android,14,3190,  upi,One-Time,No,0,Settled
+T0989,C645,M03,06-05-2026,08-05-2026,22,Windows,,4366,Netbanking ,One-Time,No,0,Settled
+T0148,C275,M04,20-04-2026,23-04-2026,49,Android,21.4,1248,Card,One-Time,Yes,0,Settled
+T0361,C601,M08,16-03-2026,19-03-2026,56,MacOS,1.9,2911, NETBANKING ,Subscription,No,0,Settled
+T0462,C357,M01,01-01-2026,02-01-2026,43,Android,33.3,2287, Upi ,One-Time,Yes,0,Settled
+T0964,C186,M01,02-02-2026,05-02-2026,43,iOS,2.1,3217,  upi,One-Time,Yes,0,Settled
+T0273,C606,M01,12-02-2026,21-02-2026,19,Android,11.7,981,Upi,One-Time,Yes,0,Settled
+T0286,C573,M03,17-01-2026,20-01-2026,34,MacOS,6.9,1639,UPI ,One-Time,No,1,Settled
+T0037,C631,M01,14-03-2026,16-03-2026,30,Android,19.9,2401,Card,Subscription,Yes,5,Chargeback
+T0510,C591,M01,04-03-2026,06-03-2026,39,Android,10.8,2300, Upi ,One-Time,Yes,0,Settled
+T0160,C256,M06,12-03-2026,13-03-2026,65,Android,26.6,1554,netbanking,Subscription,No,0,Settled
+T0106,C596,M05,25-04-2026,26-04-2026,35,Android,0.9,3121,netbanking,Subscription,Yes,0,Settled
+T0523,C539,M01,12-05-2026,13-05-2026,42,Android,11.6,2361,card,One-Time,Yes,0,Settled
+T0171,C548,M02,27-02-2026,01-03-2026,150,Android,14.5,2019,  card,One-Time,Yes,0,Settled
+T0554,C498,M07,30-01-2026,02-02-2026,41,Android,5.7,2414, Upi ,One-Time,No,1,Settled
+T0583,C378,M01,27-04-2026,06-05-2026,50,Android,7,2596,  upi,One-Time,Yes,1,Chargeback
+T0871,C436,M06,04-02-2026,08-02-2026,44,MacOS,14.1,3804,upi,One-Time,Yes,0,Settled
+T0258,C514,M01,17-02-2026,18-02-2026,37,Android,23.2,2761, Upi ,One-Time,Yes,0,Settled
+T0774,C388,M07,25-04-2026,26-04-2026,26,Android,,1755,upi,Subscription,Yes,0,Settled
+T0107,C621,M03,09-05-2026,10-05-2026,46,Windows,4.6,3713,  card,Subscription,Yes,1,Settled
+T0358,C509,M06,24-05-2026,25-05-2026,39,iOS,18.3,3191,Upi,Subscription,Yes,0,Settled
+T0908,C300,M01,12-01-2026,14-01-2026,41,Android,7.1,1289,  netbanking,One-Time,Yes,0,Settled
+T0982,C398,M06,15-03-2026,20-03-2026,30,Android,9.5,3908,card,One-Time,No,0,Settled
+T0883,C552,M08,27-05-2026,29-05-2026,25,Android,11.1,2095,Upi,One-Time,Yes,0,Settled
+T0051,C208,M02,08-04-2026,10-04-2026,19,Android,8.3,1087,UPI,One-Time,Yes,2,Settled
+T0076,C165,M02,06-03-2026,17-03-2026,31,MacOS,1.7,2004,upi,One-Time,Yes,0,Chargeback
+T0182,C317,M07,12-02-2026,17-02-2026,33,Android,16.9,3129,  upi,One-Time,Yes,1,Chargeback
+T0287,C406,M01,30-04-2026,04-05-2026,23,Android,12.7,1668,Upi,One-Time,No,0,Settled
+T0069,C529,M01,12-05-2026,14-05-2026,37,Android,5,2999,  upi,One-Time,Yes,0,Settled
+T0212,C114,M05,13-03-2026,14-03-2026,41,Android,8.6,4266, CARD ,Subscription,Yes,1,Settled
+T0383,C314,M06,18-06-2026,19-06-2026,49,iOS,7.2,1652, NETBANKING ,Subscription,Yes,1,Settled
+T0428,C240,M07,05-05-2026,11-05-2026,38,iOS,15.2,2848,Netbanking ,One-Time,Yes,0,Chargeback
+T0467,C293,M05,16-05-2026,17-05-2026,39,MacOS,7.5,1706,  upi,Subscription,No,1,Settled
+T0578,C273,M05,01-06-2026,03-06-2026,33,Android,13.1,1199,NetBanking,One-Time,Yes,3,Chargeback
+T0395,C256,M01,03-05-2026,06-05-2026,37,Android,5.7,3983,UPI,One-Time,No,0,Settled
+T0489,C332,M04,05-01-2026,07-01-2026,19,Android,5.8,2461,UPI ,One-Time,No,0,Settled
+T0381,C409,M04,24-04-2026,29-04-2026,52,Android,4.5,2948,  upi,One-Time,Yes,2,Chargeback
+T0017,C224,M04,07-04-2026,16-04-2026,48,Android,9.2,4528,  card,One-Time,Yes,1,Settled
+T0486,C644,M03,04-02-2026,06-02-2026,21,Windows,8.7,1970,Card ,One-Time,Yes,1,Settled
+T0003,C530,M07,10-01-2026,12-01-2026,38,Android,5.2,2089,  netbanking,One-Time,Yes,0,Settled
+T0309,C468,M02,13-06-2026,16-06-2026,37,iOS,10.2,1978,UPI ,One-Time,Yes,1,Settled
+T0727,C387,M02,04-05-2026,06-05-2026,45,Android,11.6,3603,card,One-Time,Yes,1,Settled
+T0872,C487,M01,10-03-2026,12-03-2026,50,Android,12.1,1734,upi,Subscription,Yes,1,Settled
+T0095,C544,M02,02-05-2026,07-05-2026,64,Android,18.6,1710,UPI ,Subscription,No,0,Chargeback
+T0119,C119,M03,12-05-2026,17-05-2026,55,Android,2.4,250,  card,One-Time,Yes,1,Settled
+T0430,C381,M06,05-01-2026,06-01-2026,19,Android,13.9,3039,upi,One-Time,No,1,Chargeback
+T0291,C293,M07,26-02-2026,28-02-2026,25,Android,3.1,2219, NETBANKING ,Subscription,Yes,4,Chargeback
+T0940,C255,M01,08-03-2026,14-03-2026,41,Android,2.3,2220,upi,One-Time,No,1,Settled
+T0885,C240,M02,16-01-2026,18-01-2026,38,iOS,10,2193,Upi,One-Time,Yes,1,Settled
+T0810,C100,M08,27-05-2026,29-05-2026,36,Android,7.6,947,upi,One-Time,Yes,1,Settled
+T0429,C367,M01,23-03-2026,26-03-2026,38,Android,8.8,2938,  upi,One-Time,Yes,0,Settled
+T0316,C588,M03,21-05-2026,24-05-2026,63,Android,7.9,2639, CARD ,One-Time,Yes,1,Settled
+T0269,C128,M01,28-01-2026,02-02-2026,46,iOS,2.2,1467,Card ,One-Time,Yes,0,Settled
+T0141,C588,M04,15-05-2026,19-05-2026,33,Android,10.5,1975, CARD ,One-Time,Yes,2,Settled
+T0652,C649,M07,30-04-2026,02-05-2026,48,Android,3.3,645,  card,Subscription,No,0,Settled
+T0257,C488,M06,13-02-2026,14-02-2026,30,Windows,23.5,2238,UPI,Subscription,Yes,0,Settled
+T0907,C361,M04,13-06-2026,17-06-2026,42,Android,25.7,1167, Upi ,One-Time,Yes,0,Settled
+T0256,C351,M06,19-05-2026,20-05-2026,22,Windows,25.8,2357,Card ,One-Time,No,1,Settled
+T0542,C530,M04,08-01-2026,13-01-2026,50,iOS,1.8,1988,Upi,One-Time,Yes,0,Settled
+T0966,C106,M04,19-01-2026,22-01-2026,41,Android,10.1,2772,UPI ,One-Time,No,0,Settled
+T0864,C632,M04,26-03-2026,27-03-2026,48,Android,13.8,2010,UPI ,One-Time,No,0,Settled
+T0294,C627,M01,22-03-2026,24-03-2026,24,Android,9.8,4782, Upi ,One-Time,No,0,Settled
+T0516,C405,M02,05-02-2026,10-02-2026,40,Android,16.3,2057,UPI ,One-Time,No,5,Chargeback
+T0456,C313,M02,09-04-2026,10-04-2026,27,Android,4.9,2167,upi,One-Time,Yes,4,Settled
+T0668,C201,M08,18-05-2026,22-05-2026,46,Android,2.4,1666,upi,One-Time,No,0,Settled
+T0114,C451,M04,04-02-2026,09-02-2026,31,iOS,8.4,2361,UPI,One-Time,Yes,0,Settled
+T0173,C438,M02,30-05-2026,04-06-2026,29,Android,6.6,2544,upi,One-Time,Yes,1,Settled
+T0630,C311,M06,25-05-2026,26-05-2026,52,Android,10.6,2758,  upi,One-Time,Yes,0,Settled
+T0879,C164,M05,07-05-2026,13-05-2026,19,Windows,16,1159,  netbanking,One-Time,No,0,Settled
+T0937,C644,M08,19-04-2026,20-04-2026,36,Android,11.8,2339,Card,Subscription,Yes,0,Settled
+T0984,C276,M04,12-01-2026,15-01-2026,27,Android,5.8,2392,  upi,One-Time,No,2,Settled
+T0164,C113,M01,17-04-2026,23-04-2026,41,Android,7.5,3072, CARD ,One-Time,Yes,0,Settled
+T0729,C436,M04,08-05-2026,10-05-2026,51,Windows,22.9,250,Upi,Subscription,Yes,0,Settled
+T0322,C335,M04,26-01-2026,27-01-2026,41,iOS,13.3,2721,UPI,One-Time,Yes,0,Settled
+T0645,C567,M05,11-06-2026,12-06-2026,50,Android,14.7,2842,  upi,One-Time,Yes,1,Settled
+T0758,C276,M08,02-02-2026,04-02-2026,38,Windows,8.6,3279,  upi,One-Time,No,0,Settled
+T0109,C240,M01,23-02-2026,25-02-2026,34,Android,24.7,4024, Upi ,Subscription,Yes,2,Settled
+T0903,C240,M01,09-04-2026,10-04-2026,19,iOS,5.7,250,UPI,One-Time,No,0,Settled
+T0626,C396,M03,13-05-2026,15-05-2026,21,Windows,6.4,3198, NETBANKING ,One-Time,Yes,0,Settled
+T0382,C543,M08,12-05-2026,19-05-2026,30,Android,13.1,2226,Card,Subscription,Yes,0,Settled
+T0693,C471,M02,30-05-2026,04-06-2026,65,Android,16.3,2800,Card,Subscription,No,1,Chargeback
+T0311,C646,M04,11-03-2026,13-03-2026,27,Android,10.9,3549, CARD ,One-Time,Yes,0,Chargeback
+T0078,C153,M05,10-05-2026,16-05-2026,37,Android,13.2,1161,card,One-Time,No,0,Chargeback
+T0568,C470,M01,13-04-2026,15-04-2026,21,Android,8.9,2629,Upi,Subscription,Yes,0,Settled
+T0933,C558,M03,24-03-2026,26-03-2026,41,iOS,16.1,2313,upi,One-Time,Yes,1,Settled
+T0165,C231,M04,05-03-2026,10-03-2026,43,Android,10.3,875,  card,One-Time,Yes,0,Settled
+T0402,C375,M08,20-03-2026,21-03-2026,72,Android,5.1,250,UPI ,One-Time,Yes,1,Settled
+T0038,C607,M04,08-05-2026,14-05-2026,56,Android,12.5,2515,  card,Subscription,Yes,0,Settled
+T0923,C505,M05,01-06-2026,03-06-2026,35,Android,5.4,3746,Upi,Subscription,No,5,Chargeback
+T0255,C387,M02,14-04-2026,18-04-2026,35,iOS,6.1,1157,UPI,One-Time,No,0,Settled
+T0789,C223,M06,25-03-2026,30-03-2026,37,Android,10,3377,Netbanking ,One-Time,Yes,1,Settled
+T0716,C354,M02,06-03-2026,07-03-2026,42,MacOS,17.3,3854,card,One-Time,Yes,0,Settled
+T0673,C210,M08,22-06-2026,23-06-2026,19,Android,19.9,3312, Upi ,One-Time,Yes,0,Settled
+T0719,C517,M05,23-01-2026,24-01-2026,31,Android,8.4,2793, CARD ,One-Time,No,2,Settled
+T0977,C508,M04,18-01-2026,21-01-2026,41,Android,9.3,2844,upi,One-Time,Yes,3,Settled
+T0452,C478,M07,02-04-2026,04-04-2026,34,Windows,3.8,2769,UPI,One-Time,Yes,0,Settled
+T0378,C235,M03,08-02-2026,19-02-2026,,iOS,6.7,1568,card,One-Time,No,4,Chargeback
+T0237,C574,M04,20-03-2026,21-03-2026,60,Android,26.1,1533, CARD ,One-Time,Yes,0,Settled
+T0612,C164,M05,08-03-2026,09-03-2026,42,Android,26.5,927,UPI,One-Time,Yes,0,Settled
+T0821,C282,M01,19-05-2026,21-05-2026,48,iOS,10.7,1810,Card ,One-Time,Yes,1,Settled
+T0086,C224,M01,31-03-2026,02-04-2026,40,Android,6.9,2182, Upi ,One-Time,Yes,1,Settled
+T0283,C264,M02,06-01-2026,07-01-2026,23,Windows,11.9,2346,UPI,One-Time,Yes,0,Settled
+T0587,C130,M02,21-05-2026,23-05-2026,35,Windows,10,2242,  card,One-Time,Yes,0,Settled
+T0950,C581,M03,25-04-2026,29-04-2026,23,iOS,14.1,928, Upi ,One-Time,No,1,Settled
+T0015,C619,M03,12-05-2026,15-05-2026,58,Android,4.8,1443,Upi,One-Time,Yes,0,Settled
+T0246,C323,M07,19-04-2026,26-04-2026,58,MacOS,7.4,1797,  upi,One-Time,No,0,Chargeback
+T0586,C471,M05,17-03-2026,22-03-2026,39,Android,,2086, CARD ,One-Time,No,1,Chargeback
+T0711,C171,M08,08-05-2026,13-05-2026,33,iOS,12.9,2527,  card,One-Time,Yes,0,Settled
+T0676,C481,M03,09-04-2026,11-04-2026,44,iOS,19,2236,Card ,One-Time,No,1,Settled
+T0112,C441,M02,27-02-2026,28-02-2026,49,iOS,13.8,3071, Upi ,One-Time,Yes,0,Settled
+T0960,C384,M04,30-01-2026,01-02-2026,25,iOS,16.5,3322, CARD ,One-Time,Yes,1,Settled
+T0706,C220,M04,26-03-2026,27-03-2026,47,Android,10.6,2186,Card,Subscription,Yes,1,Settled
+T0342,C584,M08,07-01-2026,09-01-2026,43,Android,10.1,2640,  card,One-Time,Yes,0,Settled
+T0555,C392,M01,21-05-2026,25-05-2026,28,Android,21,2944,Card,One-Time,Yes,0,Settled
+T0152,C398,M07,20-06-2026,22-06-2026,33,iOS,4.8,2432,  card,One-Time,No,0,Settled
+T0245,C303,M05,12-03-2026,14-03-2026,37,Android,8.6,1742,UPI ,Subscription,No,1,Settled
+T0371,C273,M06,05-04-2026,16-04-2026,34,iOS,14.5,2569,Card ,Subscription,Yes,0,Chargeback
+T0410,C287,M08,02-06-2026,04-06-2026,36,Android,5.1,1950, CARD ,Subscription,No,0,Settled
+T0857,C335,M06,18-06-2026,19-06-2026,19,Android,19.8,1931, CARD ,One-Time,Yes,0,Settled
+T0492,C381,M05,18-01-2026,20-01-2026,44,iOS,,4274,  upi,One-Time,Yes,2,Settled
+T0833,C586,M03,04-02-2026,08-02-2026,33,iOS,15.7,2425,UPI ,One-Time,Yes,0,Settled
+T0643,C390,M01,19-01-2026,21-01-2026,31,Android,21.9,2027,card,Subscription,Yes,3,Settled
+T0847,C577,M03,05-03-2026,07-03-2026,52,Android,6.4,2644,Upi,One-Time,Yes,1,Settled
+T0567,C389,M06,20-05-2026,21-05-2026,48,iOS,7,250,Netbanking ,One-Time,Yes,0,Settled
+T0400,C420,M03,25-04-2026,27-04-2026,48,Windows,10.3,1505,Card,One-Time,Yes,1,Settled
+T0570,C388,M04,23-01-2026,25-01-2026,50,Android,3.5,1534,card,Subscription,Yes,0,Settled
+T0873,C579,M08,20-01-2026,22-01-2026,28,iOS,12.7,1713,UPI,One-Time,Yes,0,Settled
+T0409,C136,M01,17-06-2026,18-06-2026,45,iOS,4.7,1479,Card ,One-Time,Yes,1,Settled
+T0550,C118,M03,11-04-2026,12-04-2026,59,iOS,1.4,2297,Card ,One-Time,No,1,Chargeback
+T0851,C168,M02,11-06-2026,14-06-2026,46,Windows,7.8,1319,NetBanking,One-Time,Yes,1,Settled
+T0700,C639,M02,07-03-2026,09-03-2026,23,MacOS,9.2,2024, NETBANKING ,One-Time,Yes,2,Settled
+T0705,C234,M02,30-03-2026,05-04-2026,54,iOS,8.1,2684,Upi,One-Time,No,0,Settled
+T0288,C552,M03,08-05-2026,11-05-2026,22,Windows,4.5,1889,UPI ,One-Time,Yes,0,Settled
+T0761,C250,M05,02-02-2026,03-02-2026,41,Android,7.5,3209,card,One-Time,Yes,4,Chargeback
+T0022,C310,M03,11-01-2026,15-01-2026,31,iOS,11.9,2472,  netbanking,One-Time,Yes,0,Settled
+T0592,C188,M03,13-06-2026,22-06-2026,54,Windows,27.6,3115,Card ,One-Time,Yes,0,Chargeback
+T0364,C316,M01,10-05-2026,12-05-2026,19,iOS,3.9,1626, CARD ,One-Time,No,0,Settled
+T0522,C353,M03,18-01-2026,20-01-2026,69,Android,8,3574,Card,One-Time,Yes,0,Settled
+T0047,C510,M03,18-04-2026,19-04-2026,51,Android,7.7,2365,  upi,One-Time,Yes,1,Settled
+T0075,C579,M01,06-05-2026,11-05-2026,37,Windows,9.3,2175,upi,One-Time,Yes,4,Settled
+T0094,C409,M03,01-03-2026,12-03-2026,25,Android,1.4,1984,Card ,One-Time,Yes,1,Chargeback
+T0156,C454,M05,30-04-2026,04-05-2026,31,Android,1.2,1408,card,One-Time,Yes,0,Settled
+T0825,C370,M07,31-01-2026,06-02-2026,45,iOS,5,2274,Upi,One-Time,No,1,Chargeback
+T0441,C198,M07,15-02-2026,16-02-2026,47,Android,18.6,3587,Upi,One-Time,No,0,Settled
+T0215,C295,M05,26-04-2026,30-04-2026,36,Android,3.4,4881,  upi,One-Time,No,1,Chargeback
+T0329,C307,M05,23-02-2026,24-02-2026,55,Windows,8.9,2265,card,One-Time,Yes,0,Settled
+T0001,C281,M06,26-04-2026,27-04-2026,32,Android,6.6,3106,Upi,One-Time,Yes,0,Settled
+T0962,C285,M03,13-06-2026,14-06-2026,19,iOS,5.9,1092,NetBanking,Subscription,No,0,Settled
+T0393,C411,M05,11-01-2026,13-01-2026,45,Android,10.7,2762,upi,One-Time,No,0,Settled
+T0633,C490,M01,01-02-2026,02-02-2026,23,iOS,25.8,3563,card,One-Time,Yes,0,Settled
+T0855,C268,M02,09-03-2026,10-03-2026,24,Android,5.9,1822,Card,One-Time,Yes,0,Settled
+T0308,C258,M05,24-05-2026,25-05-2026,38,Android,13.4,2813,Card,One-Time,No,2,Settled
+T0837,C455,M06,28-04-2026,29-04-2026,33,Android,6.3,2017,Card,One-Time,Yes,1,Settled
+T0752,C309,M03,02-04-2026,03-04-2026,45,iOS,10,2001,  card,One-Time,Yes,0,Settled
+T0242,C602,M06,27-01-2026,29-01-2026,34,iOS,13.3,3232,UPI,Subscription,Yes,1,Settled
+T0291,C293,M07,26-02-2026,28-02-2026,25,Android,3.1,2219, NETBANKING ,Subscription,Yes,4,Chargeback
+T0638,C643,M05,10-01-2026,11-01-2026,40,iOS,7.1,1855,NetBanking,One-Time,No,0,Settled
+T0408,C510,M07,20-06-2026,23-06-2026,32,iOS,9.8,1924,  card,One-Time,Yes,0,Settled
+T0916,C409,M08,05-04-2026,08-04-2026,55,iOS,2.7,2613,  upi,One-Time,Yes,2,Settled
+T0862,C456,M06,04-05-2026,09-05-2026,37,Android,8.8,2113,Card,Subscription,Yes,0,Settled
+T0781,C559,M02,24-01-2026,25-01-2026,33,Android,24.5,2242,Upi,One-Time,Yes,0,Settled
+T0734,C338,M03,02-04-2026,09-04-2026,35,iOS,9.6,2217,UPI,One-Time,Yes,0,Settled
+T0611,C361,M04,13-01-2026,15-01-2026,50,MacOS,26.5,3125,UPI,One-Time,Yes,1,Chargeback
+T0832,C180,M04,20-02-2026,21-02-2026,39,Android,15.7,1825,  netbanking,One-Time,Yes,0,Settled
+T0259,C369,M01,25-03-2026,01-04-2026,44,iOS,9.7,3577,UPI ,One-Time,Yes,0,Chargeback
+T0139,C175,M06,06-04-2026,07-04-2026,37,Android,7.9,3929,upi,One-Time,Yes,1,Chargeback
+T0614,C156,M08,17-01-2026,18-01-2026,43,Android,10.1,2722,Upi,One-Time,No,0,Settled
+T0870,C412,M02,05-03-2026,07-03-2026,43,Android,3.4,3380,  upi,Subscription,Yes,0,Settled
+T0493,C607,M05,14-03-2026,21-03-2026,45,Android,14.4,2251,card,One-Time,Yes,0,Chargeback
+T0928,C234,M07,16-06-2026,18-06-2026,27,Android,5.6,2343,NetBanking,One-Time,Yes,1,Settled
+T0545,C525,M01,11-01-2026,14-01-2026,49,iOS,1.3,3062, CARD ,One-Time,No,2,Settled
+T0133,C100,M05,10-06-2026,13-06-2026,43,Windows,8.9,3772,upi,One-Time,Yes,0,Settled
+T0849,C409,M01,20-04-2026,21-04-2026,31,iOS,12,2635,UPI,One-Time,No,0,Settled
+T0444,C550,M02,25-05-2026,26-05-2026,41,Android,1.4,2917,Upi,Subscription,Yes,2,Settled
+T0535,C393,M01,19-01-2026,21-01-2026,,Android,6.5,1389,UPI,Subscription,No,0,Settled
+T0807,C281,M05,19-02-2026,23-02-2026,35,Android,12.7,2267, Upi ,One-Time,Yes,1,Settled
+T0074,C330,M02,15-06-2026,18-06-2026,29,Android,4.5,1600,  netbanking,One-Time,Yes,0,Settled
+T0406,C549,M07,03-06-2026,04-06-2026,27,Android,6.4,2806,upi,One-Time,Yes,0,Settled
+T0371,C273,M06,05-04-2026,16-04-2026,34,iOS,14.5,2569,Card ,Subscription,Yes,0,Chargeback
+T0582,C619,M04,04-03-2026,06-03-2026,48,Windows,7.3,2590,Card ,One-Time,No,0,Settled
+T0416,C184,M02,25-04-2026,28-04-2026,50,Windows,5.9,1717,upi,One-Time,Yes,0,Settled
+T0546,C202,M03,26-02-2026,27-02-2026,32,Windows,12.3,2593,  netbanking,One-Time,Yes,0,Settled
+T0113,C439,M03,21-05-2026,22-05-2026,32,iOS,,2205,Card ,One-Time,Yes,0,Settled
+T0333,C554,M05,31-03-2026,02-04-2026,44,Windows,8.3,3867,  netbanking,One-Time,Yes,2,Settled
+T0764,C463,M01,15-06-2026,17-06-2026,38,Windows,26.8,3109,Card,Subscription,No,1,Settled
+T0699,C635,M05,12-04-2026,13-04-2026,65,iOS,15.2,1474,UPI,One-Time,Yes,0,Settled
+T0370,C224,M07,30-03-2026,04-04-2026,36,Windows,8.2,1328,Card,One-Time,No,3,Chargeback
+T0020,C548,M05,19-02-2026,24-02-2026,24,iOS,3.1,1170,  upi,One-Time,Yes,0,Settled
+T0377,C411,M08,14-03-2026,25-03-2026,34,iOS,7.3,2319,Card,One-Time,Yes,0,Settled
+T0675,C214,M05,29-05-2026,30-05-2026,40,Android,7.5,3152,UPI ,One-Time,Yes,0,Settled
+T0829,C488,M07,19-05-2026,20-05-2026,46,MacOS,1.2,2599,Card ,One-Time,Yes,1,Settled
+T0625,C492,M08,13-05-2026,14-05-2026,23,MacOS,9.7,2020,Upi,One-Time,Yes,1,Settled
+T0328,C552,M04,27-01-2026,31-01-2026,33,Android,5.2,4101,  upi,One-Time,Yes,2,Settled
+T0733,C309,M01,14-06-2026,20-06-2026,24,iOS,8.4,2387,UPI,Subscription,Yes,1,Settled
+T0388,C416,M08,31-01-2026,11-02-2026,36,iOS,10.4,3272,upi,One-Time,Yes,0,Settled
+T0553,C119,M02,11-06-2026,12-06-2026,29,Windows,2.1,1125, CARD ,One-Time,No,0,Settled
+T0455,C113,M01,20-03-2026,21-03-2026,32,Android,31.4,2186,  upi,One-Time,No,2,Chargeback
+T0886,C569,M03,07-01-2026,09-01-2026,58,Android,5.5,3815,upi,One-Time,Yes,2,Settled
+T0102,C183,M05,17-01-2026,19-01-2026,35,iOS,8.3,2742,card,One-Time,No,1,Settled
+T0715,C400,M06,13-06-2026,16-06-2026,30,Windows,9.6,2191,upi,One-Time,Yes,1,Settled
+T0861,C466,M06,18-03-2026,19-03-2026,44,Android,1.1,250,UPI ,Subscription,Yes,0,Settled
+T0500,C192,M04,24-01-2026,27-01-2026,30,Windows,15.2,3034,card,Subscription,No,0,Settled
+T0014,C229,M06,22-04-2026,24-04-2026,55,Android,5.1,2411,Card ,One-Time,Yes,2,Settled
+T0060,C252,M01,20-03-2026,22-03-2026,41,iOS,5.5,3689, CARD ,One-Time,No,1,Settled
+T0759,C394,M01,28-03-2026,29-03-2026,42,Android,8.7,2641,Card,Subscription,Yes,1,Settled
+T0755,C271,M05,20-03-2026,23-03-2026,59,iOS,3.4,2387,Card ,One-Time,Yes,2,Settled
+T0193,C462,M01,24-06-2026,26-06-2026,26,MacOS,6.8,1963,  upi,One-Time,Yes,0,Settled
+T0877,C183,M03,10-04-2026,11-04-2026,19,Windows,22,2299,Card ,One-Time,No,1,Settled
+T0898,C470,M02,13-06-2026,14-06-2026,34,iOS,5.7,2934, Upi ,One-Time,Yes,1,Settled
+T0324,C355,M04,03-06-2026,05-06-2026,28,MacOS,12.8,3135,upi,One-Time,No,0,Settled
+T0996,C411,M03,15-02-2026,2026-02-30,35,Android,20,3127,Upi,One-Time,Yes,0,Settled
+T0956,C181,M07,10-02-2026,21-02-2026,34,Windows,8,1546, CARD ,One-Time,Yes,0,Settled
+T0162,C481,M08,03-06-2026,05-06-2026,35,Android,1.5,2203,UPI,One-Time,No,2,Settled
+T0278,C525,M04,25-04-2026,26-04-2026,27,Android,1.8,1061,UPI,One-Time,No,0,Settled
+T1000,C609,M04,13-04-2026,16-04-2026,56,Android,4.8,4073, Upi ,Subscription,Yes,0,
+T0217,C497,M01,20-02-2026,01-03-2026,24,Windows,3.6,3821,NetBanking,One-Time,Yes,0,Settled
+T0605,C405,M08,03-03-2026,05-03-2026,210,Windows,21.6,2601,UPI,One-Time,Yes,2,Settled
+T0631,C396,M08,19-06-2026,25-06-2026,42,Android,2.5,1799,UPI ,One-Time,No,0,Settled
+T0623,C231,M08,17-05-2026,28-05-2026,55,Android,6.1,2514,upi,One-Time,No,0,Chargeback
+T0120,C626,M05,13-02-2026,14-02-2026,42,Windows,11.1,4037,Card ,One-Time,Yes,0,Settled
+T0795,C109,M01,06-04-2026,09-04-2026,36,iOS,21.3,4106,  upi,One-Time,Yes,1,Settled
+T0595,C220,M01,16-05-2026,17-05-2026,50,Android,14,3425,Netbanking ,Subscription,Yes,0,Settled
+T0985,C560,M01,09-05-2026,11-05-2026,33,iOS,6.6,3040,UPI ,One-Time,Yes,0,Settled
+T0601,C431,M04,09-03-2026,10-03-2026,25,Windows,6.6,2899,UPI ,One-Time,Yes,0,Settled
+T0589,C549,M02,08-03-2026,13-03-2026,27,Android,6.2,1717,  upi,One-Time,No,2,Chargeback
+T0227,C210,M01,24-01-2026,26-01-2026,42,Android,8.6,2319,card,One-Time,Yes,0,Settled
+T0547,C523,M03,23-03-2026,25-03-2026,38,Android,17.2,1068, CARD ,One-Time,No,0,Settled
+T0641,C144,M06,29-05-2026,31-05-2026,42,iOS,3.2,2512,  upi,One-Time,Yes,1,Settled
+T0261,C156,M01,09-02-2026,12-02-2026,45,Android,14.2,2941, Upi ,Subscription,Yes,0,Settled
+T0306,C288,M04,26-05-2026,30-05-2026,49,Android,3.2,2938, CARD ,One-Time,Yes,5,Chargeback
+T0240,C262,M01,03-02-2026,05-02-2026,35,Android,9.7,3387, NETBANKING ,One-Time,No,1,Settled
+T0905,C326,M08,04-03-2026,05-03-2026,40,MacOS,6.9,3212,card,One-Time,Yes,0,Settled
+T0963,C478,M01,14-05-2026,16-05-2026,26,Windows,1.5,1104,UPI,One-Time,Yes,1,Settled
+T0506,C175,M06,05-03-2026,06-03-2026,43,iOS,3.3,2068,upi,One-Time,No,0,Settled
+T0307,C132,M03,08-06-2026,10-06-2026,32,Android,3.5,3324,  upi,One-Time,Yes,4,Settled
+T0994,C384,M04,30-01-2026,2026-02-30,25,iOS,16.5,3322, CARD ,One-Time,Yes,1,Settled
+T0206,C572,M02,20-02-2026,24-02-2026,24,Android,3.4,3090,  upi,One-Time,Yes,0,Settled
+T0805,C179,M01,09-06-2026,11-06-2026,45,iOS,12.4,308,upi,Subscription,Yes,1,Settled
+T0671,C112,M01,04-06-2026,09-06-2026,37,Windows,13.8,2686, Upi ,Subscription,Yes,1,Settled
+T0362,C609,M01,11-03-2026,13-03-2026,33,Windows,16.2,2470, CARD ,One-Time,Yes,3,Settled
+T0498,C325,M05,31-01-2026,05-02-2026,42,Windows,14.8,1419,UPI ,Subscription,Yes,0,Settled
+T0831,C206,M05,31-03-2026,02-04-2026,34,Android,10.5,3384,NetBanking,Subscription,Yes,0,Settled
+T0839,C399,M03,23-01-2026,24-01-2026,30,iOS,2.1,2127,UPI ,One-Time,Yes,0,Settled
+T0882,C185,M05,12-06-2026,13-06-2026,58,Android,4.4,437,  card,Subscription,No,0,Settled
+T0300,C414,M05,28-04-2026,29-04-2026,35,Windows,6.7,3201,upi,Subscription,Yes,2,Settled
+T0440,C581,M05,15-03-2026,16-03-2026,57,iOS,0.8,1975,UPI ,One-Time,Yes,0,Settled
+T0919,C608,M02,20-05-2026,26-05-2026,52,Windows,6.1,2527,Card,Subscription,Yes,5,Chargeback
+T0845,C322,M01,19-04-2026,21-04-2026,48,Windows,7.7,2632,Card,One-Time,Yes,3,Settled
+T0229,C147,M05,11-02-2026,17-02-2026,31,Android,3.4,2612, CARD ,One-Time,No,0,Settled
+T0062,C129,M04,06-06-2026,07-06-2026,38,Android,16.2,2843,UPI ,One-Time,No,0,Settled
+T0190,C647,M02,21-06-2026,25-06-2026,48,Windows,26.4,3996,UPI ,Subscription,No,0,Settled
+T0103,C629,M02,26-02-2026,01-03-2026,33,iOS,,2529,Card,One-Time,No,0,Settled
+T0602,C295,M06,22-03-2026,24-03-2026,40,iOS,5.2,1342, NETBANKING ,One-Time,No,0,Settled
+T0860,C308,M04,20-06-2026,24-06-2026,41,Android,1.8,2187, Upi ,One-Time,Yes,0,Settled
+T0228,C348,M04,27-05-2026,05-06-2026,45,Android,18.4,2790,  card,One-Time,Yes,0,Chargeback
+T0658,C427,M02,11-05-2026,15-05-2026,46,Android,18.2,699,Netbanking ,One-Time,No,0,Settled
+T0274,C550,M05,29-03-2026,04-04-2026,47,MacOS,1.5,2291,UPI,One-Time,No,0,Settled
+T0501,C239,M06,25-04-2026,01-05-2026,50,Android,12.2,2213,  card,Subscription,Yes,0,Settled
+T0473,C140,M01,17-01-2026,18-01-2026,31,iOS,29.4,1941,Card ,Subscription,Yes,2,Settled
+T0939,C465,M07,29-05-2026,30-05-2026,37,Windows,4.9,2654,upi,One-Time,No,2,Chargeback
+T0180,C432,M06,28-02-2026,06-03-2026,41,iOS,5.6,3554,UPI,One-Time,Yes,0,Settled
+T0418,C420,M06,20-02-2026,25-02-2026,20,Android,20.3,1411,UPI ,One-Time,Yes,0,Settled
+T0143,C125,M08,12-04-2026,13-04-2026,34,Android,6.8,1367,UPI,One-Time,Yes,0,Settled
+T0945,C396,M03,16-03-2026,20-03-2026,68,Android,12.6,2191,NetBanking,One-Time,Yes,0,Settled
+T0754,C337,M04,07-02-2026,09-02-2026,35,Android,6,1164,  upi,One-Time,No,1,Settled
+T0490,C406,M04,07-02-2026,08-02-2026,29,iOS,3,4769, CARD ,One-Time,No,0,Settled
+T0135,C385,M05,10-05-2026,11-05-2026,37,iOS,5.3,2932,Upi,One-Time,Yes,0,Settled
+T0559,C411,M05,03-04-2026,09-04-2026,22,iOS,10.6,2575,Card,One-Time,Yes,1,Settled
+T0841,C503,M01,05-04-2026,16-04-2026,45,Android,6.6,2286,UPI,One-Time,Yes,0,Chargeback
+T0330,C209,M02,04-04-2026,09-04-2026,26,Android,10.4,2323,Card ,One-Time,No,0,Settled
+T0976,C155,M05,24-06-2026,29-06-2026,24,Android,8.1,1416,upi,One-Time,Yes,0,Settled
+T0488,C106,M02,29-04-2026,03-05-2026,26,iOS,14.8,3489, NETBANKING ,One-Time,Yes,1,Settled
+T0551,C620,M04,10-06-2026,14-06-2026,46,Android,6.7,1692,UPI ,One-Time,Yes,1,Settled
+T0222,C344,M04,02-01-2026,03-01-2026,41,Android,4.3,2159, Upi ,One-Time,Yes,0,Settled
+T0275,C390,M05,21-02-2026,27-02-2026,40,Android,6.2,2585,  card,One-Time,Yes,0,Settled
+T0930,C106,M06,02-03-2026,04-03-2026,36,Android,20.2,1887,  upi,One-Time,Yes,0,Settled
+T0520,C249,M07,12-06-2026,13-06-2026,50,Android,14.2,2014,upi,One-Time,Yes,0,Settled
+T0166,C244,M03,19-03-2026,20-03-2026,61,Android,9.2,899, CARD ,One-Time,Yes,1,Settled
+T0234,C591,M05,21-01-2026,24-01-2026,52,MacOS,12.5,250, CARD ,Subscription,Yes,1,Settled
+T0468,C193,M08,24-04-2026,28-04-2026,35,iOS,11.3,2134,  netbanking,One-Time,No,0,Settled
+T0392,C437,M01,25-05-2026,26-05-2026,32,iOS,7.8,1756,Card,One-Time,Yes,1,Settled
+T0689,C159,M06,14-01-2026,15-01-2026,53,Android,7.3,2099,UPI,One-Time,No,2,Settled
+T0108,C555,M02,27-04-2026,04-05-2026,64,Windows,5.4,3128,card,One-Time,No,1,Chargeback
+T0072,C354,M03,22-02-2026,01-03-2026,39,Android,8.1,4431,Card ,Subscription,Yes,0,Chargeback
+T0418,C420,M06,20-02-2026,25-02-2026,20,Android,20.3,1411,UPI ,One-Time,Yes,0,Settled
+T0680,C115,M03,29-01-2026,03-02-2026,39,iOS,13.1,2759,upi,One-Time,Yes,0,Settled
+T0007,C188,M06,25-05-2026,30-05-2026,44,Android,3.7,250,Card,Subscription,Yes,2,Settled
+T0146,C195,M02,14-02-2026,16-02-2026,48,iOS,20.9,3103,  card,Subscription,No,0,Settled
+T0380,C370,M06,06-02-2026,09-02-2026,32,iOS,14.4,2338,Card ,One-Time,Yes,0,Settled
+T0511,C594,M01,01-03-2026,05-03-2026,34,Android,8.9,383,  upi,One-Time,Yes,0,Settled
+T0964,C186,M01,02-02-2026,05-02-2026,43,iOS,2.1,3217,  upi,One-Time,Yes,0,Settled
+T0639,C544,M06,25-04-2026,26-04-2026,42,Windows,14.2,3313,Upi,Subscription,Yes,0,Settled
+T0048,C550,M02,16-06-2026,19-06-2026,25,iOS,16.3,3344,UPI ,Subscription,Yes,0,Settled
+T0701,C610,M02,21-01-2026,22-01-2026,54,Android,2.9,2018,NetBanking,One-Time,No,1,Settled
+T0214,C559,M06,08-02-2026,17-02-2026,31,Android,1.9,685,upi,One-Time,Yes,0,Settled
+T0944,C278,M03,05-04-2026,08-04-2026,37,iOS,7.8,4443,Card,One-Time,Yes,1,Settled
+T0678,C121,M04,17-02-2026,19-02-2026,45,Android,4.8,972,upi,One-Time,No,1,Settled
+T0574,C605,M06,03-02-2026,04-02-2026,19,Android,13.9,1145,upi,One-Time,Yes,1,Settled
+T0091,C293,M01,03-02-2026,04-02-2026,64,Android,4.2,2510,Card ,One-Time,Yes,1,Settled
+T0016,C158,M02,01-01-2026,04-01-2026,27,iOS,10.7,3966,UPI ,Subscription,Yes,2,Settled
+T0132,C378,M08,29-04-2026,30-04-2026,50,iOS,4.4,2126, Upi ,One-Time,Yes,0,Settled
+T0487,C322,M04,22-02-2026,03-03-2026,32,Android,1.2,1415,UPI ,One-Time,No,0,Settled
+T0846,C212,M07,28-05-2026,31-05-2026,30,iOS,7.9,28780,Netbanking ,One-Time,Yes,2,Settled
+T0266,C227,M02,26-05-2026,29-05-2026,28,Android,16.4,2728,  netbanking,Subscription,No,2,Settled
+T0499,C335,M03,14-01-2026,15-01-2026,47,Android,11.6,1232,UPI,One-Time,No,1,Settled
+T0271,C266,M01,30-03-2026,02-04-2026,38,Android,9.6,3508,card,Subscription,No,0,Settled
+T0790,C119,M05,17-06-2026,22-06-2026,19,Android,14.2,648,UPI,Subscription,Yes,0,Settled
+T0478,C176,M05,13-06-2026,16-06-2026,40,Android,3.5,2136,  card,One-Time,Yes,0,Settled
+T0196,C513,M02,14-05-2026,18-05-2026,60,iOS,8.7,1621,card,One-Time,No,0,Chargeback
+T0524,C199,M05,19-01-2026,20-01-2026,42,Windows,10.6,2475,Card ,One-Time,Yes,0,Settled
+T0618,C293,M03,07-05-2026,12-05-2026,30,MacOS,9.2,2350,Upi,One-Time,Yes,1,Settled
+T0099,C260,M01,15-02-2026,16-02-2026,46,Android,16,1611,Netbanking ,One-Time,Yes,0,Settled
+T0978,C425,M03,27-03-2026,28-03-2026,33,iOS,5.1,3723,  upi,One-Time,Yes,0,Settled
+T0777,C387,M05,04-06-2026,15-06-2026,39,iOS,14.2,2158,UPI ,One-Time,Yes,0,Settled
+T0203,C243,M04,17-04-2026,19-04-2026,38,Android,2,1996,Netbanking ,Subscription,Yes,0,Settled
+T0346,C539,M06,25-05-2026,27-05-2026,48,Android,11.8,3075, CARD ,One-Time,Yes,0,Settled
+T0773,C476,M05,12-04-2026,16-04-2026,60,MacOS,2.3,932,UPI,One-Time,No,0,Settled
+T0071,C584,M02,31-01-2026,04-02-2026,32,Windows,6,3051,Upi,One-Time,Yes,2,Settled
+T0101,C338,M07,25-05-2026,01-06-2026,,Windows,6.4,1867,UPI ,One-Time,Yes,0,Settled
+T0268,C466,M01,31-01-2026,06-02-2026,50,Android,6.4,2933,UPI,One-Time,Yes,0,Settled
+T0121,C600,M05,09-06-2026,10-06-2026,30,Android,15.8,2191,Upi,One-Time,Yes,0,Settled
+T0424,C231,M01,07-04-2026,12-04-2026,44,Windows,4.8,2800,Card,One-Time,Yes,3,Settled
+T0974,C633,M08,18-03-2026,19-03-2026,26,Android,13.2,250, CARD ,One-Time,Yes,0,Settled
+T0662,C234,M07,28-03-2026,29-03-2026,53,Windows,8.1,2348,Upi,One-Time,Yes,1,Settled
+T0616,C450,M06,30-01-2026,03-02-2026,38,iOS,13.2,1854,netbanking,Subscription,Yes,0,Settled
+T0814,C151,M05,04-04-2026,05-04-2026,46,Windows,12.3,1878,card,One-Time,Yes,2,Settled
+T0628,C614,M01,15-02-2026,16-02-2026,55,iOS,6.4,3149,Upi,One-Time,Yes,1,Settled
+T0609,C390,M06,19-06-2026,20-06-2026,23,Android,13.3,250,upi,Subscription,Yes,0,Settled
+T0703,C131,M01,10-03-2026,13-03-2026,47,Android,5,1076, Upi ,Subscription,Yes,2,Settled
+T0331,C492,M06,19-02-2026,22-02-2026,48,iOS,1.9,2075,  card,One-Time,Yes,1,Settled
+T0718,C554,M01,15-03-2026,21-03-2026,42,Android,5.1,2772, CARD ,One-Time,Yes,0,Settled
+T0947,C111,M05,18-04-2026,22-04-2026,29,iOS,7.5,2082, CARD ,One-Time,Yes,0,Settled
+T0030,C434,M05,21-04-2026,27-04-2026,51,iOS,16.9,3501, CARD ,One-Time,No,1,Chargeback
+T0590,C645,M01,12-06-2026,14-06-2026,35,Windows,6.2,3684,card,Subscription,Yes,4,Settled
+T0683,C386,M01,27-01-2026,29-01-2026,60,Android,19.8,1901,Upi,One-Time,Yes,0,Settled
+T0979,C162,M04,31-03-2026,03-04-2026,53,Android,8.6,2416,upi,One-Time,Yes,0,Settled
+T0482,C224,M02,07-02-2026,11-02-2026,37,Android,13.1,3189,Upi,One-Time,Yes,2,Settled
+T0357,C316,M06,21-03-2026,24-03-2026,34,Android,4.2,14390,upi,One-Time,Yes,0,Settled
+T0192,C108,M02,11-05-2026,15-05-2026,58,iOS,9.9,2015,Card,One-Time,Yes,0,Settled
+T0598,C126,M05,20-03-2026,23-03-2026,35,Windows,7.3,3515,Card ,One-Time,No,1,Settled
+T0802,C219,M03,13-06-2026,19-06-2026,44,Android,17.8,1617,netbanking,One-Time,Yes,0,Settled
+T0613,C532,M08,04-04-2026,06-04-2026,35,Android,4,2090, CARD ,Subscription,No,0,Settled
+T0787,C264,M06,06-03-2026,09-03-2026,53,Android,3.7,2220, CARD ,One-Time,Yes,0,Settled
+T0179,C472,M07,23-05-2026,24-05-2026,26,Android,12.9,2518,UPI,One-Time,Yes,1,Settled
+T0028,C160,M01,27-01-2026,30-01-2026,30,Windows,4.2,3433,card,One-Time,Yes,1,Settled
+T0195,C452,M01,10-02-2026,12-02-2026,31,Windows,13.6,2929,Upi,Subscription,Yes,0,Settled
+T0573,C513,M04,07-02-2026,09-02-2026,45,iOS,9.2,737,Upi,Subscription,Yes,0,Settled
+T0959,C537,M04,07-06-2026,10-06-2026,46,MacOS,2.7,2934,  card,One-Time,Yes,2,Settled
+T0305,C290,M07,30-04-2026,01-05-2026,42,iOS,11.5,3929,UPI,One-Time,Yes,0,Settled
+T0770,C351,M05,20-06-2026,29-06-2026,44,Windows,2.6,2015,Card,One-Time,Yes,0,Settled
+T0934,C222,M06,09-02-2026,10-02-2026,44,Windows,23.7,1347,card,One-Time,No,2,Settled
+T0325,C438,M07,10-06-2026,11-06-2026,37,iOS,5.3,3030,NetBanking,One-Time,Yes,0,Settled
+T0397,C373,M07,30-05-2026,02-06-2026,40,Android,16.3,4146, CARD ,One-Time,Yes,1,Chargeback
+T0793,C589,M03,05-02-2026,06-02-2026,29,Android,17.3,3312,Card ,One-Time,No,1,Settled
+T0011,C309,M03,03-04-2026,06-04-2026,19,Android,3.3,2383,UPI,Subscription,Yes,2,Settled
+T0138,C237,M04,05-04-2026,10-04-2026,52,Windows,3.6,896,Upi,Subscription,Yes,4,Chargeback
+T0031,C595,M06,28-03-2026,29-03-2026,50,iOS,1.5,2209,Card ,One-Time,No,0,Chargeback
+T0828,C159,M02,24-02-2026,26-02-2026,30,iOS,10.5,4436,  card,One-Time,Yes,1,Settled
+T0765,C626,M08,04-02-2026,06-02-2026,26,Android,2,2241, NETBANKING ,One-Time,Yes,0,Settled
+T0649,C514,M05,18-04-2026,24-04-2026,25,Android,2.8,1134,  upi,One-Time,Yes,1,Settled
+T0442,C191,M01,13-05-2026,15-05-2026,22,Android,6.1,2441,Upi,One-Time,Yes,0,Settled
+T0840,C642,M04,04-05-2026,05-05-2026,19,Android,2.9,2906,Upi,One-Time,No,2,Settled
+T0210,C609,M04,13-04-2026,16-04-2026,56,Android,4.8,4073, Upi ,Subscription,Yes,0,Settled
+T0844,C635,M03,20-06-2026,23-06-2026,20,Windows,5.6,957,card,One-Time,Yes,0,Settled
+T0111,C396,M04,05-06-2026,08-06-2026,39,Android,10.5,3304,card,One-Time,No,1,Settled
+T0863,C264,M06,14-05-2026,19-05-2026,51,iOS,7.1,2487,card,One-Time,Yes,1,Settled
+T0565,C379,M05,21-05-2026,23-05-2026,19,Android,6.7,604,Card,One-Time,Yes,2,Settled
+T0110,C447,M07,04-01-2026,09-01-2026,33,Android,17.3,4158,UPI,Subscription,Yes,0,Settled
+T0932,C642,M03,16-01-2026,17-01-2026,54,iOS,10.8,3406,Card,One-Time,Yes,1,Settled
+T0599,C220,M08,19-06-2026,20-06-2026,53,MacOS,12,1582,Upi,One-Time,Yes,0,Settled
+T0560,C585,M04,28-03-2026,06-04-2026,24,Android,6.7,3870,UPI,One-Time,Yes,0,Settled
+T0367,C395,M06,27-02-2026,05-03-2026,29,Android,5.1,1741,  upi,One-Time,Yes,2,Settled
+T0801,C584,M06,24-02-2026,25-02-2026,29,Windows,5.9,1134,  card,One-Time,Yes,0,Settled
+T0538,C520,M02,03-04-2026,04-04-2026,60,Windows,7.3,2156,upi,One-Time,No,1,Settled
+T0593,C264,M03,08-05-2026,09-05-2026,38,Android,2.4,1468,UPI ,Subscription,Yes,0,Settled
+T0335,C645,M01,09-02-2026,12-02-2026,46,Android,12.4,2822,  upi,Subscription,No,1,Settled
+T0653,C105,M05,09-06-2026,13-06-2026,35,iOS,9.6,1369,  card,Subscription,Yes,0,Settled
+T0200,C399,M03,21-03-2026,22-03-2026,47,Windows,22.3,3493,Upi,One-Time,Yes,1,Settled
+T0443,C540,M06,19-01-2026,23-01-2026,35,Android,10.7,916, CARD ,One-Time,Yes,1,Chargeback
+T0270,C293,M01,16-03-2026,18-03-2026,49,Windows,4.7,3341, Upi ,One-Time,Yes,0,Settled
+T0373,C479,M03,06-05-2026,08-05-2026,26,Android,6.8,1495,netbanking,One-Time,Yes,1,Settled
+T0082,C560,M03,09-04-2026,10-04-2026,23,Android,5.3,3394,Card ,One-Time,No,0,Chargeback
+T0830,C169,M02,03-02-2026,05-02-2026,69,Android,2.9,3572,  upi,One-Time,Yes,0,Settled
+T0856,C182,M04,06-04-2026,07-04-2026,42,Windows,4.4,3520,Netbanking ,Subscription,No,0,Settled
+T0264,C437,M01,20-01-2026,22-01-2026,28,Android,4.6,2269, Upi ,Subscription,Yes,0,Settled
+T0681,C361,M01,18-03-2026,19-03-2026,37,Android,7.8,2810,  upi,One-Time,No,0,Settled
+T0012,C377,M08,18-03-2026,23-03-2026,42,Android,14.5,1172,UPI,Subscription,No,1,Settled
+T0083,C298,M06,27-01-2026,28-01-2026,33,iOS,14.1,2371, CARD ,One-Time,Yes,0,Settled
+T0740,C215,M03,29-01-2026,04-02-2026,37,Android,10.2,3293,Upi,One-Time,Yes,3,Chargeback
+T0465,C271,M04,15-04-2026,21-04-2026,35,Android,6.3,2708,UPI,Subscription,Yes,0,Settled
+T0897,C166,M02,27-04-2026,28-04-2026,37,iOS,10.5,2376, Upi ,Subscription,Yes,1,Settled
+T0697,C583,M06,18-06-2026,27-06-2026,53,Android,23.5,1163,card,Subscription,Yes,0,Settled
+T0267,C532,M02,11-04-2026,12-04-2026,25,Android,6.4,2953,UPI ,One-Time,Yes,0,Settled
+T0842,C148,M06,26-05-2026,27-05-2026,69,Android,1.9,629,UPI,One-Time,Yes,3,Settled
+T0186,C154,M05,11-06-2026,13-06-2026,40,MacOS,10.3,2587,NetBanking,Subscription,Yes,0,Settled
+T0029,C607,M01,18-05-2026,22-05-2026,48,Android,10.1,2301,Netbanking ,One-Time,No,0,Settled
+T0786,C406,M03,04-04-2026,07-04-2026,67,iOS,17.3,797,Netbanking ,One-Time,No,0,Settled
+T0868,C607,M06,09-03-2026,10-03-2026,33,Windows,4.8,1540,upi,One-Time,Yes,2,Settled
+T0505,C269,M04,02-03-2026,03-03-2026,56,iOS,16.9,3622,Card,Subscription,Yes,0,Settled
+T0302,C332,M01,03-03-2026,05-03-2026,43,Windows,4.4,3264,Card ,One-Time,Yes,2,Settled
+T0477,C555,M03,28-05-2026,30-05-2026,35,Android,6.2,1510,upi,Subscription,No,0,Settled
+T0896,C188,M07,01-04-2026,06-04-2026,47,Android,4,1985, CARD ,One-Time,Yes,0,Settled
+T0834,C639,M05,18-06-2026,20-06-2026,33,iOS,9.1,1182,  upi,One-Time,Yes,0,Settled
+T0405,C531,M08,02-02-2026,04-02-2026,46,iOS,10.2,1153,upi,One-Time,Yes,1,Settled
+T0104,C602,M08,27-04-2026,29-04-2026,19,Android,3.5,3540, Upi ,Subscription,Yes,0,Settled
+T0541,C360,M08,19-03-2026,21-03-2026,34,iOS,6.5,2475,NetBanking,One-Time,Yes,0,Settled
+T0073,C475,M07,05-03-2026,07-03-2026,41,MacOS,6.5,852,Upi,One-Time,Yes,0,Settled
+T0529,C151,M06,13-03-2026,15-03-2026,53,Android,12.7,3053,Card ,One-Time,Yes,2,Settled
+T0449,C614,M01,13-05-2026,18-05-2026,43,Android,4.3,4087,Upi,Subscription,Yes,0,Settled
+T0968,C236,M02,29-03-2026,01-04-2026,38,Android,6,2758, Upi ,One-Time,Yes,0,Settled
+T0052,C118,M01,01-02-2026,05-02-2026,19,Android,11.9,3294,  upi,One-Time,Yes,0,Settled
+T0174,C473,M08,06-04-2026,08-04-2026,38,Android,5.4,1772,UPI ,One-Time,Yes,1,Chargeback
+T0946,C539,M02,01-02-2026,06-02-2026,48,Windows,4.1,2967,Upi,One-Time,No,0,Settled
+T0286,C573,M03,17-01-2026,20-01-2026,34,MacOS,6.9,1639,UPI ,One-Time,No,1,Settled
+T0360,C349,M05,17-01-2026,18-01-2026,42,iOS,13.9,3102,  upi,One-Time,Yes,0,Settled
+T0750,C307,M07,22-03-2026,26-03-2026,47,Windows,13.4,3489,  upi,One-Time,Yes,3,Chargeback
+T0622,C480,M04,07-02-2026,11-02-2026,28,Windows,15.1,1641,Upi,Subscription,Yes,0,Settled
+T0594,C539,M05,10-03-2026,12-03-2026,49,iOS,13.2,323,  card,One-Time,No,0,Settled
+T0690,C607,M04,18-06-2026,20-06-2026,58,iOS,7,1779,upi,One-Time,Yes,2,Settled
+T0784,C325,M05,07-01-2026,11-01-2026,25,Android,7.6,2404,netbanking,One-Time,Yes,3,Settled
+T0349,C193,M05,05-01-2026,06-01-2026,38,Android,9.9,1898,Card,Subscription,Yes,1,Settled
+T0852,C311,M02,20-05-2026,25-05-2026,35,Android,10.8,3105, CARD ,Subscription,Yes,0,Settled
+T0735,C399,M01,30-03-2026,01-04-2026,53,Android,7.2,2303,  card,Subscription,No,2,Settled
+T0063,C429,M04,11-05-2026,15-05-2026,20,Android,11.7,1606,upi,One-Time,Yes,3,Settled
+T0710,C504,M04,21-06-2026,24-06-2026,32,Android,7.2,3051,upi,Subscription,Yes,0,Settled
+T0149,C615,M03,12-01-2026,16-01-2026,28,iOS,8.1,1899,UPI,One-Time,Yes,0,Settled
+T0353,C197,M04,16-02-2026,18-02-2026,42,Android,9.3,1736, Upi ,Subscription,Yes,0,Settled
+T0189,C144,M06,13-06-2026,14-06-2026,31,Android,1.8,2229,UPI,One-Time,Yes,0,Settled
+T0484,C376,M03,13-04-2026,15-04-2026,38,MacOS,10.6,3718, NETBANKING ,One-Time,Yes,2,Settled
+T0794,C351,M01,04-05-2026,09-05-2026,30,Android,8,2359,NetBanking,Subscription,No,0,Settled
+T0399,C270,M04,22-06-2026,26-06-2026,61,Android,1.8,3444,UPI,Subscription,Yes,2,Settled
+T0942,C330,M07,15-05-2026,16-05-2026,39,Android,11.3,2177,Upi,One-Time,No,5,Chargeback
+T0938,C192,M01,15-06-2026,19-06-2026,23,Android,23.2,2729, CARD ,One-Time,Yes,1,Settled
+T0809,C395,M04,01-01-2026,03-01-2026,45,MacOS,,250,upi,One-Time,Yes,1,Settled
+T0811,C168,M01,13-06-2026,14-06-2026,39,Android,5.1,2381,card,Subscription,No,1,Chargeback
+T0198,C554,M07,26-03-2026,30-03-2026,27,iOS,9.9,1172,NetBanking,One-Time,Yes,1,Settled
+T0640,C565,M07,15-06-2026,17-06-2026,36,Android,12.9,2281,card,Subscription,Yes,0,Settled
+T0720,C476,M08,21-01-2026,23-01-2026,28,Android,2.9,1821, Upi ,One-Time,No,2,Settled
+T0127,C281,M03,15-05-2026,19-05-2026,41,Windows,6.4,4678,Card ,One-Time,Yes,1,Settled
+T0422,C506,M01,10-04-2026,12-04-2026,48,Windows,12.3,2001,Card,One-Time,No,0,Settled
+T0957,C357,M06,15-05-2026,16-05-2026,42,Android,2.9,3770,card,Subscription,No,0,Settled
+T0691,C514,M02,19-05-2026,22-05-2026,43,Android,6.9,977,Upi,One-Time,Yes,0,Settled
+T0204,C483,M01,23-04-2026,26-04-2026,46,Android,11.2,2534,Card ,One-Time,Yes,0,Settled
+T0354,C331,M04,25-05-2026,29-05-2026,31,iOS,5,3593, Upi ,Subscription,Yes,4,Settled
+T0604,C456,M06,26-04-2026,30-04-2026,36,iOS,8.4,3435,  netbanking,One-Time,No,0,Settled
+T0915,C602,M08,15-02-2026,18-02-2026,40,Windows,6.5,2899,UPI ,One-Time,Yes,2,Settled
+T0935,C171,M06,13-03-2026,20-03-2026,36,Android,14.4,4824,UPI,One-Time,Yes,1,Settled
+T0926,C147,M02,01-06-2026,04-06-2026,41,Android,8.9,1028,upi,One-Time,No,1,Settled
+T0356,C547,M04,05-04-2026,06-04-2026,28,Android,10.7,2221,Card ,One-Time,Yes,0,Settled
+T0059,C493,M01,22-06-2026,23-06-2026,38,Windows,15,1387,Upi,One-Time,Yes,0,Settled
+T0890,C489,M05,06-02-2026,08-02-2026,34,iOS,11.5,2278, Upi ,One-Time,No,0,Settled
+T0130,C380,M05,19-02-2026,24-02-2026,24,Windows,21.6,3754,  netbanking,One-Time,Yes,0,Settled
+T0035,C205,M04,24-04-2026,25-04-2026,54,iOS,2.2,1568,Card,One-Time,Yes,0,Settled
+T0967,C278,M08,14-04-2026,18-04-2026,44,iOS,8.2,2509,UPI,Subscription,No,1,Settled
+T0216,C142,M06,23-05-2026,29-05-2026,29,Android,9.7,1854,Netbanking ,Subscription,Yes,1,Settled
+T0421,C531,M05,02-01-2026,04-01-2026,47,iOS,6.4,3475,UPI ,One-Time,Yes,1,Settled
+T0235,C529,M08,21-01-2026,26-01-2026,50,iOS,4.7,2960, Upi ,One-Time,Yes,0,Settled
+T0437,C229,M01,19-04-2026,21-04-2026,20,Android,8.7,1697,Card ,Subscription,No,1,Settled
+T0363,C214,M01,06-04-2026,09-04-2026,42,Windows,10.4,1902, Upi ,One-Time,Yes,0,Settled
+T0953,C151,M02,29-01-2026,01-02-2026,19,iOS,24.2,3513,Card,One-Time,Yes,0,Settled
+T0336,C416,M05,01-01-2026,07-01-2026,48,Windows,4.1,2298,Netbanking ,One-Time,No,4,Chargeback
+T0417,C147,M01,15-06-2026,16-06-2026,47,iOS,3.4,3722,UPI,One-Time,Yes,2,Settled
+T0648,C473,M04,01-01-2026,12-01-2026,30,Android,4.7,2243,UPI ,Subscription,Yes,1,Settled
+T0738,C234,M02,01-05-2026,03-05-2026,21,Android,6.5,2381,Card,One-Time,No,0,Chargeback
+T0480,C573,M03,11-01-2026,15-01-2026,59,Android,24.5,1328,upi,One-Time,Yes,0,Settled
+T0987,C187,M03,12-02-2026,17-02-2026,30,Android,10.4,3495,  netbanking,One-Time,Yes,0,Settled
+T0345,C607,M06,11-05-2026,13-05-2026,23,Windows,8.6,1812,  upi,One-Time,Yes,1,Settled
+T0927,C602,M02,20-04-2026,29-04-2026,26,Android,,2633,  upi,Subscription,Yes,1,Settled
+T0464,C590,M02,07-02-2026,08-02-2026,38,iOS,18,1983,  card,One-Time,Yes,0,Settled
+T0826,C617,M01,19-06-2026,30-06-2026,41,iOS,4.7,1740, Upi ,One-Time,Yes,0,Settled
+T0635,C352,M01,19-01-2026,20-01-2026,34,iOS,,1428,upi,Subscription,Yes,1,Settled
+T0387,C506,M05,01-03-2026,03-03-2026,27,Android,5.4,1510,Card ,One-Time,Yes,0,Settled
+T0151,C402,M07,06-05-2026,08-05-2026,37,Android,4.7,2137,card,One-Time,Yes,0,Settled
+T0495,C238,M06,19-01-2026,20-01-2026,35,MacOS,5,4012,card,One-Time,Yes,0,Settled
+T0340,C260,M08,16-05-2026,20-05-2026,41,Android,4.4,2721,NetBanking,One-Time,No,0,Settled
+T0458,C546,M04,29-04-2026,01-05-2026,37,Windows,5.4,2468, CARD ,One-Time,Yes,0,Settled
+T0836,C439,M04,17-01-2026,18-01-2026,31,iOS,17.6,1805,UPI,One-Time,Yes,0,Settled
+T0457,C501,M08,22-04-2026,24-04-2026,40,Android,6,2446,  card,One-Time,Yes,0,Settled
+T0569,C411,M03,24-03-2026,29-03-2026,35,iOS,9.3,3169,upi,Subscription,No,0,Chargeback
+T0321,C201,M08,16-02-2026,19-02-2026,19,Android,6.7,2005,Card,One-Time,Yes,0,Settled
+T0726,C248,M01,19-02-2026,02-03-2026,,Windows,1.5,2653,  upi,One-Time,Yes,0,Settled
+T0147,C438,M03,23-02-2026,28-02-2026,54,iOS,7.9,1770,card,One-Time,Yes,1,Settled
+T0656,C133,M03,05-01-2026,11-01-2026,44,Android,12.3,2609,  card,Subscription,Yes,0,Settled
+T0426,C469,M06,25-05-2026,26-05-2026,31,Android,11.8,2985,UPI,Subscription,Yes,0,Settled
+T0504,C531,M04,26-02-2026,09-03-2026,46,Android,16.3,635,UPI ,One-Time,No,0,Settled
+T0655,C434,M07,15-01-2026,20-01-2026,43,Android,21.2,2143,UPI,One-Time,Yes,0,Settled
+T0144,C633,M04,17-04-2026,18-04-2026,43,Windows,5.4,2783,UPI ,One-Time,Yes,0,Settled
+T0730,C125,M04,03-06-2026,09-06-2026,31,iOS,7.5,3009,UPI,Subscription,Yes,0,Settled
+T0021,C570,M06,03-06-2026,05-06-2026,31,Android,3.9,3869,Card,Subscription,No,0,Settled
+T0948,C626,M07,26-02-2026,01-03-2026,45,Windows,5.5,2063,UPI,Subscription,No,0,Settled
+T0993,C210,M08,22-06-2026,N/A,19,Android,19.9,3312, Upi ,One-Time,Yes,0,Settled
+T0619,C272,M01,19-06-2026,26-06-2026,38,iOS,6.1,2733,UPI ,One-Time,Yes,2,Settled
+T0460,C490,M05,12-01-2026,17-01-2026,40,Android,17,1831, CARD ,Subscription,No,0,Settled
+T0125,C178,M01,02-06-2026,04-06-2026,23,iOS,8.1,3772,Upi,One-Time,No,3,Settled
+T0791,C512,M02,26-04-2026,27-04-2026,,Android,13.3,2038,  netbanking,One-Time,Yes,1,Settled
+T0122,C422,M05,27-04-2026,06-05-2026,36,iOS,3.6,2833,Upi,One-Time,No,0,Settled
+T0427,C193,M02,06-03-2026,07-03-2026,35,Android,3.4,4169,  upi,One-Time,Yes,1,Settled
+T0433,C313,M05,12-06-2026,16-06-2026,35,Android,7.8,1434,Card ,One-Time,No,0,Settled
+T0282,C371,M02,24-06-2026,05-07-2026,46,Android,18.5,2734, CARD ,Subscription,No,0,Chargeback
+T0230,C321,M01,25-01-2026,27-01-2026,39,iOS,11,3313, Upi ,One-Time,Yes,0,Settled
+T0155,C159,M01,19-03-2026,23-03-2026,33,Windows,3.7,2105,UPI,One-Time,Yes,0,Settled
+T0951,C611,M04,31-01-2026,07-02-2026,34,Android,6.2,2247,UPI ,One-Time,No,0,Settled
+T0485,C389,M01,23-03-2026,25-03-2026,32,Android,5.8,3039, Upi ,One-Time,Yes,1,Settled
+T0972,C538,M01,30-03-2026,02-04-2026,24,Windows,12.4,3079, Upi ,Subscription,Yes,0,Settled
+T0317,C398,M03,30-01-2026,02-02-2026,49,iOS,13.4,2530,Card,One-Time,Yes,0,Settled
+T0579,C114,M07,06-01-2026,07-01-2026,48,Windows,3.8,2604,Card,One-Time,Yes,2,Settled
+T0785,C458,M08,05-02-2026,10-02-2026,43,iOS,14.8,2693,Card,One-Time,No,0,Settled
+T0632,C559,M06,12-06-2026,13-06-2026,43,Android,5.4,1801,UPI ,One-Time,No,4,Settled
+T0391,C265,M05,08-01-2026,12-01-2026,44,Android,1.1,1334,NetBanking,One-Time,Yes,0,Settled
+T0288,C552,M03,08-05-2026,11-05-2026,22,Windows,4.5,1889,UPI ,One-Time,Yes,0,Settled
+T0576,C155,M04,19-01-2026,26-01-2026,51,MacOS,6.8,1685, Upi ,One-Time,Yes,5,Chargeback
+T0124,C529,M03,23-01-2026,25-01-2026,46,Windows,15.5,2685,UPI ,One-Time,Yes,1,Settled
+T0820,C401,M02,11-03-2026,13-03-2026,48,Windows,7.6,3256, CARD ,One-Time,Yes,1,Settled
+T0806,C320,M01,21-01-2026,30-01-2026,36,iOS,34.1,3706,Card ,Subscription,Yes,0,Settled
+T0822,C222,M05,19-03-2026,21-03-2026,37,Android,17.4,1574,card,One-Time,Yes,0,Settled
+T0079,C486,M04,10-03-2026,16-03-2026,55,iOS,2.2,3734,Card ,One-Time,Yes,4,Chargeback
+T0211,C309,M05,05-03-2026,07-03-2026,47,iOS,4.6,2896, NETBANKING ,Subscription,Yes,0,Settled
+T0772,C327,M04,15-01-2026,21-01-2026,23,Android,3.5,1901,Card,One-Time,Yes,1,Settled
+T0292,C582,M01,25-02-2026,01-03-2026,37,Android,3.6,1998, NETBANKING ,Subscription,Yes,3,Settled
+T0815,C273,M01,13-01-2026,17-01-2026,43,Windows,7.5,1347,  upi,Subscription,No,4,Settled
+T0607,C155,M07,06-03-2026,11-03-2026,27,iOS,2.9,3477, Upi ,Subscription,No,0,Chargeback
+T0566,C484,M05,11-03-2026,22-03-2026,54,Android,0.5,1847,UPI,One-Time,Yes,0,Settled
+T0591,C256,M08,21-05-2026,24-05-2026,41,Android,4.1,3772, CARD ,One-Time,Yes,1,Settled
+T0209,C175,M01,22-03-2026,26-03-2026,51,Windows,14,2893,  netbanking,One-Time,Yes,0,Settled
+T0280,C249,M07,23-06-2026,24-06-2026,30,iOS,13.2,2558,Upi,One-Time,Yes,0,Settled
+T0728,C304,M01,23-02-2026,28-02-2026,46,iOS,8.3,2927,Card,One-Time,No,0,Settled
+T0068,C392,M02,03-04-2026,05-04-2026,49,iOS,1.9,4611,netbanking,One-Time,No,0,Settled
+T0474,C235,M01,24-03-2026,29-03-2026,45,Android,4.2,2385, Upi ,Subscription,No,1,Settled
+T0704,C355,M07,22-05-2026,23-05-2026,20,Windows,6.1,3913,upi,One-Time,Yes,2,Settled
+T0537,C217,M04,02-05-2026,03-05-2026,59,Android,2.6,1121,Netbanking ,One-Time,Yes,0,Settled
+T0887,C582,M03,25-02-2026,27-02-2026,33,Android,8.3,3017,card,One-Time,No,1,Settled
+T0824,C113,M05,12-01-2026,15-01-2026,41,Android,,3421,  netbanking,Subscription,Yes,0,Settled
+T0709,C387,M03,22-04-2026,23-04-2026,30,Windows,11.3,2662,Card ,One-Time,Yes,0,Settled
+T0901,C193,M04,08-01-2026,12-01-2026,41,Windows,0.5,456,Card,One-Time,Yes,0,Settled
+T0698,C625,M05,03-06-2026,08-06-2026,49,Windows,6.4,2214,Card ,Subscription,Yes,0,Settled
+T0713,C573,M06,09-06-2026,11-06-2026,47,Android,11.5,3115, CARD ,One-Time,Yes,0,Settled
+T0219,C294,M08,10-04-2026,13-04-2026,40,iOS,10.9,3408,NetBanking,One-Time,Yes,0,Settled
+T0666,C502,M05,01-01-2026,04-01-2026,43,Windows,22.4,1639,UPI,One-Time,No,0,Settled
+T0874,C182,M03,16-01-2026,27-01-2026,28,Android,7,1301,  upi,Subscription,No,0,Chargeback
+T0407,C482,M02,16-06-2026,20-06-2026,33,Windows,15.1,3261,  netbanking,One-Time,Yes,0,Settled
+T0470,C453,M04,31-01-2026,06-02-2026,22,iOS,16.2,3948,Card ,One-Time,Yes,1,Chargeback
+T0889,C252,M02,31-05-2026,01-06-2026,55,iOS,13,2122,UPI ,One-Time,Yes,0,Settled
+T0277,C271,M03,20-05-2026,21-05-2026,42,Windows,9.3,2058,UPI ,One-Time,Yes,4,Settled
+T0372,C562,M02,12-05-2026,13-05-2026,19,MacOS,10.8,2005,card,Subscription,Yes,2,Settled
+T0760,C516,M04,02-03-2026,04-03-2026,33,Android,12.5,992,UPI ,One-Time,Yes,1,Settled
+T0702,C506,M03,18-01-2026,23-01-2026,39,Android,3,1842,Upi,One-Time,Yes,0,Settled
+T0853,C340,M07,22-02-2026,24-02-2026,33,Android,17.5,3177,UPI,One-Time,Yes,0,Settled
+T0991,C586,M03,04-02-2026,N/A,33,iOS,15.7,2425,UPI ,One-Time,Yes,0,Settled
+T0532,C151,M05,30-05-2026,31-05-2026,24,Android,11.3,1568,card,One-Time,No,1,Settled
+T0089,C647,M02,27-02-2026,04-03-2026,,Android,7.5,1069,UPI,One-Time,No,0,Settled
+T0025,C540,M06,20-05-2026,24-05-2026,41,iOS,27.2,1844,upi,One-Time,Yes,0,Chargeback
+T0525,C131,M01,09-01-2026,12-01-2026,44,Android,8.1,1981,card,Subscription,Yes,0,Settled
+T0339,C245,M01,29-05-2026,01-06-2026,29,Android,6.6,2219,Card ,One-Time,Yes,0,Settled
+T0159,C279,M06,05-04-2026,06-04-2026,40,Android,5.6,1012, Upi ,Subscription,Yes,0,Settled
+T0924,C276,M04,19-04-2026,21-04-2026,47,iOS,13.4,2364,upi,One-Time,Yes,0,Settled
+T0893,C405,M02,24-05-2026,27-05-2026,36,iOS,4.1,3831,NetBanking,One-Time,Yes,1,Settled
+T0115,C382,M02,29-01-2026,30-01-2026,50,Windows,12.7,2079,Upi,One-Time,Yes,0,Settled
+T0622,C480,M04,07-02-2026,11-02-2026,28,Windows,15.1,1641,Upi,Subscription,Yes,0,Settled
+T0644,C444,M02,11-06-2026,12-06-2026,56,Android,25.3,2721,netbanking,One-Time,Yes,4,Chargeback
+T0513,C489,M01,12-06-2026,14-06-2026,39,iOS,2.6,2591,  upi,Subscription,Yes,2,Settled
+T0914,C214,M08,09-06-2026,10-06-2026,37,Windows,19.9,2131,netbanking,One-Time,Yes,1,Settled
+T0199,C303,M02,20-04-2026,22-04-2026,32,iOS,7.3,2521,  upi,One-Time,Yes,1,Settled
+T0046,C216,M06,24-03-2026,26-03-2026,46,iOS,18.8,1421,  card,Subscription,Yes,0,Settled
+T0746,C135,M04,19-04-2026,21-04-2026,53,Android,12.1,1476,Netbanking ,One-Time,Yes,0,Settled
+T0202,C440,M08,12-02-2026,14-02-2026,37,Android,11,4317, Upi ,Subscription,Yes,0,Settled
+T0717,C211,M04,23-01-2026,30-01-2026,35,Android,8.3,1946,UPI,Subscription,Yes,0,Settled
+T0137,C556,M08,18-06-2026,20-06-2026,37,Windows,9.5,4271, Upi ,One-Time,Yes,0,Settled
+T0562,C538,M02,19-06-2026,21-06-2026,43,MacOS,5.8,1534, Upi ,One-Time,No,4,Chargeback
+T0961,C208,M04,06-05-2026,09-05-2026,56,Windows,2.9,2261, Upi ,One-Time,Yes,1,Settled
+T0803,C165,M07,14-05-2026,18-05-2026,35,iOS,6.4,2833,Upi,One-Time,Yes,0,Settled
+T0843,C315,M04,23-01-2026,24-01-2026,34,Android,12.4,1691, Upi ,One-Time,No,1,Settled
+T0892,C649,M08,20-06-2026,25-06-2026,22,Android,4.9,1479,  upi,Subscription,No,0,Settled
+T0434,C309,M07,16-04-2026,19-04-2026,35,Android,15.4,1840,Card,One-Time,Yes,2,Settled
+T0265,C542,M08,05-05-2026,07-05-2026,31,Windows,10.2,2798,card,Subscription,Yes,0,Settled
+T0191,C307,M08,04-01-2026,11-01-2026,29,iOS,6.5,2475,  card,One-Time,Yes,3,Settled
+T0096,C302,M05,13-03-2026,19-03-2026,47,Android,3.4,1880,Card,One-Time,No,0,Chargeback
+T0661,C252,M02,11-02-2026,17-02-2026,36,MacOS,4.2,1873,Card,One-Time,Yes,0,Settled
+T0588,C562,M03,21-04-2026,22-04-2026,25,Android,19.3,3396,  upi,One-Time,Yes,0,Settled
+T0659,C434,M05,27-01-2026,01-02-2026,39,Android,6.2,3289,UPI ,One-Time,Yes,0,Settled
+T0365,C325,M05,13-04-2026,17-04-2026,38,Windows,10.3,3625, CARD ,One-Time,Yes,2,Chargeback
+T0188,C460,M01,28-05-2026,01-06-2026,52,MacOS,6.2,2881,Card ,One-Time,Yes,2,Settled
+T0301,C182,M06,14-05-2026,19-05-2026,50,Android,,1535,  card,Subscription,Yes,1,Settled
+T0512,C101,M07,16-02-2026,18-02-2026,26,Android,8.9,2454, NETBANKING ,One-Time,Yes,0,Settled
+T0066,C615,M04,23-06-2026,24-06-2026,60,MacOS,10.3,2437,  upi,One-Time,No,0,Settled
+T0254,C467,M02,25-01-2026,28-01-2026,67,iOS,8.7,3578, Upi ,Subscription,No,0,Settled
+T0105,C127,M06,23-01-2026,24-01-2026,50,Android,6.3,4258,card,One-Time,Yes,2,Settled
+T0714,C348,M07,16-03-2026,17-03-2026,51,iOS,12,2555, CARD ,Subscription,Yes,1,Settled
+T0220,C102,M03,30-01-2026,01-02-2026,46,iOS,10,1746,  upi,One-Time,Yes,0,Settled
+T0981,C609,M08,11-06-2026,15-06-2026,,Android,30.5,2546,Upi,One-Time,Yes,0,Settled
+T0389,C314,M01,29-01-2026,09-02-2026,41,Android,14.9,2078,  upi,One-Time,Yes,0,Settled
+T0544,C213,M08,12-03-2026,15-03-2026,33,Android,9.3,2246,card,One-Time,Yes,2,Settled
+T0983,C286,M06,20-06-2026,23-06-2026,39,Android,1.1,1391,Card,One-Time,Yes,0,Settled
+T0596,C588,M02,27-02-2026,01-03-2026,35,iOS,13.6,2506,card,One-Time,No,0,Settled
+T0118,C109,M05,31-05-2026,03-06-2026,25,iOS,9.7,2218,UPI,One-Time,Yes,0,Settled
+T0521,C426,M07,03-05-2026,09-05-2026,27,Android,13.6,1961,Card ,Subscription,No,5,Chargeback
+T0413,C420,M01,19-04-2026,20-04-2026,47,Windows,1.7,2497,NetBanking,One-Time,Yes,0,Settled
+T0737,C517,M02,17-03-2026,19-03-2026,23,iOS,19.3,3677,  upi,One-Time,Yes,4,Settled
+T0725,C371,M01,13-01-2026,14-01-2026,28,Android,15,1781,Card,One-Time,Yes,0,Settled
+T0065,C462,M05,18-02-2026,19-02-2026,31,iOS,2.1,1425,upi,One-Time,Yes,0,Settled
+T0783,C563,M04,05-03-2026,07-03-2026,41,iOS,0.5,1610,netbanking,One-Time,Yes,0,Settled
+T0663,C451,M02,05-02-2026,16-02-2026,56,Android,1.1,2619,Upi,One-Time,Yes,0,Settled
+T0642,C418,M06,10-03-2026,12-03-2026,35,Windows,7.1,250, CARD ,One-Time,No,1,Settled
+T0479,C116,M05,25-03-2026,26-03-2026,42,MacOS,5,250,card,One-Time,Yes,0,Settled
+T0669,C596,M02,13-06-2026,17-06-2026,47,Android,11.3,3322,Card ,One-Time,No,1,Settled
+T0971,C180,M02,06-01-2026,09-01-2026,25,Android,7.2,1473,Card,Subscription,Yes,1,Settled
+T0183,C362,M04,12-03-2026,13-03-2026,46,Android,11.8,2440,Card ,One-Time,Yes,3,Settled
+T0341,C555,M01,18-01-2026,19-01-2026,41,iOS,7.6,1981, Upi ,Subscription,Yes,0,Settled
+T0023,C560,M08,11-03-2026,13-03-2026,48,Android,9.7,2125,Card ,One-Time,No,0,Settled
+T0168,C355,M06,13-06-2026,14-06-2026,47,Android,3.2,2233, NETBANKING ,Subscription,Yes,3,Settled
+T0533,C266,M03,18-06-2026,19-06-2026,44,Android,8.2,2205,Upi,One-Time,Yes,1,Settled
+T0042,C387,M07,26-04-2026,28-04-2026,37,iOS,12.6,2041,Upi,Subscription,Yes,0,Settled
+T0262,C179,M06,27-04-2026,01-05-2026,31,Windows,6.2,3380,  netbanking,One-Time,Yes,0,Settled
+T0724,C457,M08,27-05-2026,28-05-2026,39,Android,6.6,1015,  card,One-Time,No,5,Chargeback
+T0158,C622,M05,05-01-2026,07-01-2026,51,Android,12.8,2847,upi,One-Time,Yes,1,Settled
+T0497,C467,M03,02-04-2026,04-04-2026,33,iOS,19.3,1939,  netbanking,One-Time,Yes,0,Settled
+T0289,C602,M04,21-01-2026,27-01-2026,29,Windows,15.1,2418,  upi,One-Time,Yes,2,Settled
+T0208,C167,M05,15-02-2026,16-02-2026,41,iOS,12.9,3348,  card,One-Time,Yes,0,Settled
+T0376,C316,M01,06-03-2026,09-03-2026,30,Android,12.1,2047,UPI,Subscription,Yes,0,Settled
+T0355,C228,M04,07-04-2026,11-04-2026,56,Windows,,1858,upi,Subscription,No,0,Settled
+T0999,C201,M08,18-05-2026,22-05-2026,46,Android,2.4,1666,upi,One-Time,No,0,
+T0039,C612,M02,06-05-2026,10-05-2026,52,Windows,22.6,779, NETBANKING ,Subscription,Yes,2,Settled
+T0326,C215,M05,17-01-2026,18-01-2026,45,iOS,3.1,2559,netbanking,One-Time,No,0,Settled
+T0150,C261,M01,26-02-2026,07-03-2026,28,iOS,12.3,2720,NetBanking,One-Time,Yes,1,Settled
+T0540,C298,M07,24-06-2026,26-06-2026,39,iOS,11.3,1647,Upi,One-Time,No,0,Settled
+T0272,C587,M02,07-04-2026,08-04-2026,47,Android,10.6,2577,UPI,One-Time,Yes,1,Settled
+T0170,C117,M08,30-05-2026,06-06-2026,21,iOS,11.6,1824,upi,Subscription,Yes,1,Settled
+T0818,C280,M04,10-04-2026,12-04-2026,39,Android,3.1,2619,Card ,One-Time,Yes,5,Settled
+T0057,C373,M04,13-04-2026,14-04-2026,59,Windows,6.1,1418,Upi,One-Time,No,2,Chargeback
+T0515,C208,M03,15-03-2026,17-03-2026,48,Windows,17.7,2540, Upi ,One-Time,No,0,Settled
+T0058,C556,M04,08-01-2026,10-01-2026,24,Android,6.9,1013, CARD ,One-Time,Yes,0,Settled
+T0743,C587,M07,20-01-2026,21-01-2026,22,Android,12,3461,card,One-Time,Yes,0,Settled
+T0411,C459,M05,21-03-2026,22-03-2026,40,Android,8,1482,UPI,One-Time,Yes,1,Settled
+T0694,C473,M03,02-02-2026,03-02-2026,33,Android,5.4,2830,  upi,One-Time,No,1,Settled
+T0646,C294,M07,12-04-2026,13-04-2026,30,Android,5.2,3314,UPI ,One-Time,Yes,0,Settled
+T0438,C642,M04,15-02-2026,17-02-2026,34,iOS,1.6,3495,card,One-Time,Yes,2,Settled
+T0279,C147,M07,01-01-2026,02-01-2026,22,Windows,3.1,2977, CARD ,One-Time,Yes,0,Settled
+T0469,C407,M01,17-05-2026,26-05-2026,21,iOS,4.4,1587,Card,One-Time,Yes,2,Settled
+T0332,C494,M02,12-01-2026,16-01-2026,33,MacOS,5.7,1936,UPI,Subscription,No,0,Settled
+T0859,C365,M03,07-02-2026,09-02-2026,46,Android,11.7,1915,UPI,One-Time,Yes,0,Settled
+T0912,C426,M07,10-04-2026,11-04-2026,51,Android,6.4,2387, Upi ,One-Time,Yes,2,Settled
+T0637,C223,M05,23-06-2026,24-06-2026,29,MacOS,17.8,250,netbanking,One-Time,No,0,Settled
+T0708,C546,M06,09-04-2026,13-04-2026,45,iOS,10.2,2848,UPI ,One-Time,Yes,0,Settled
+T0197,C361,M05,19-01-2026,24-01-2026,45,Android,6.6,3443,upi,One-Time,Yes,1,Chargeback
+T0600,C514,M05,10-04-2026,13-04-2026,45,iOS,5.1,1997,Upi,One-Time,Yes,0,Settled
+T0248,C618,M03,13-06-2026,17-06-2026,41,iOS,11.1,2360,card,Subscription,Yes,1,Settled
+T0026,C541,M02,23-01-2026,24-01-2026,23,Android,13.3,2540,Card ,One-Time,No,3,Chargeback
+T0476,C237,M02,25-03-2026,28-03-2026,27,Android,12.6,2239,card,Subscription,Yes,0,Settled
+T0747,C141,M03,24-01-2026,27-01-2026,39,Windows,10.2,1274,  card,One-Time,Yes,5,Chargeback
+T0762,C616,M01,17-01-2026,18-01-2026,36,Android,3.7,2393,card,One-Time,Yes,0,Settled
+T0778,C157,M02,21-04-2026,23-04-2026,31,Windows,3.4,3705, Upi ,One-Time,Yes,1,Settled
+T0779,C328,M06,04-03-2026,05-03-2026,44,iOS,1.8,3111,  card,One-Time,No,0,Settled
+T0439,C372,M06,20-02-2026,22-02-2026,46,Android,16.4,1500,  card,One-Time,Yes,0,Settled
+T0949,C457,M07,02-02-2026,04-02-2026,30,Android,,1967,UPI,One-Time,No,0,Chargeback
+T0019,C120,M07,19-02-2026,21-02-2026,40,Android,11.5,2390,netbanking,One-Time,Yes,4,Settled
+T0757,C326,M03,11-04-2026,12-04-2026,38,Android,27.4,2024,NetBanking,One-Time,Yes,1,Settled
+T0475,C265,M02,26-05-2026,29-05-2026,35,Windows,,1246,UPI ,One-Time,No,0,Settled
+T0624,C477,M04,09-04-2026,11-04-2026,42,Android,5,2823,  card,One-Time,Yes,0,Settled
+T0347,C102,M08,01-03-2026,10-03-2026,40,MacOS,,1539, Upi ,One-Time,Yes,0,Settled
+T0401,C224,M02,01-02-2026,03-02-2026,49,Windows,13.2,2799,Card,One-Time,No,2,Settled
+T0205,C540,M01,21-04-2026,23-04-2026,39,iOS,11.1,2943,Upi,Subscription,Yes,1,Settled
+T0936,C548,M02,18-03-2026,19-03-2026,34,Android,6.1,1375,Upi,Subscription,No,1,Chargeback
+T0620,C219,M01,10-03-2026,13-03-2026,35,iOS,10.8,2253,UPI ,One-Time,Yes,0,Settled
+T0295,C293,M07,01-02-2026,03-02-2026,36,iOS,7.8,1668,  upi,One-Time,Yes,2,Settled
+T0660,C165,M03,30-05-2026,01-06-2026,24,Android,22.3,336,upi,One-Time,Yes,1,Settled
+T0374,C318,M03,23-03-2026,24-03-2026,49,iOS,9.6,995,  card,One-Time,Yes,2,Chargeback
+T0412,C540,M05,03-02-2026,06-02-2026,50,Android,6.1,2304,  card,One-Time,Yes,0,Settled
+T0647,C393,M01,21-06-2026,25-06-2026,44,Android,1,2200, NETBANKING ,One-Time,No,0,Chargeback
+T0176,C510,M01,27-03-2026,28-03-2026,24,iOS,6.6,2864,  netbanking,One-Time,Yes,1,Settled
+T0178,C384,M08,21-04-2026,25-04-2026,33,Windows,2.4,2490,card,One-Time,Yes,4,Chargeback
+T0390,C357,M07,31-01-2026,06-02-2026,33,iOS,12.4,3409,  card,One-Time,Yes,0,Settled
+T0696,C129,M04,14-04-2026,18-04-2026,19,MacOS,3.9,2709,Upi,One-Time,Yes,1,Settled
+T0534,C564,M05,12-05-2026,15-05-2026,31,Windows,10.7,1710,  netbanking,One-Time,No,1,Settled
+T0491,C384,M05,06-06-2026,07-06-2026,26,iOS,9.1,2053,  netbanking,One-Time,Yes,4,Settled
+T0318,C446,M05,27-03-2026,28-03-2026,54,MacOS,24.7,1211,UPI,One-Time,Yes,0,Settled
+T0032,C627,M08,10-03-2026,11-03-2026,30,Android,9.6,2271, Upi ,One-Time,Yes,2,Settled
+T0751,C442,M02,18-06-2026,23-06-2026,46,iOS,16.4,2512,Upi,One-Time,No,0,Settled
+T0187,C352,M03,25-02-2026,28-02-2026,49,iOS,6.4,2151,Card,One-Time,Yes,1,Settled
+T0988,C415,M01,09-02-2026,13-02-2026,25,Android,10,1990,upi,One-Time,Yes,0,Settled
+T0466,C226,M05,06-06-2026,13-06-2026,41,Windows,2.8,676, NETBANKING ,One-Time,Yes,0,Settled
+T0682,C407,M02,16-05-2026,22-05-2026,41,Windows,14.3,2852,upi,One-Time,No,3,Chargeback
+T0471,C540,M03,27-05-2026,05-06-2026,32,Android,5.6,2418,  upi,One-Time,Yes,0,Settled
+T0970,C602,M02,01-04-2026,04-04-2026,33,Android,5.4,1513,NetBanking,Subscription,Yes,0,Settled
+T0929,C461,M05,23-01-2026,26-01-2026,62,MacOS,1.2,3568,UPI,One-Time,Yes,0,Settled
+T0732,C532,M01,05-01-2026,06-01-2026,36,Android,2.3,2830,UPI,Subscription,Yes,1,Settled
+T0232,C522,M03,16-05-2026,18-05-2026,32,iOS,13.1,2446,  upi,One-Time,Yes,1,Settled
+T0027,C415,M04,17-03-2026,18-03-2026,35,Android,5.2,1030,Netbanking ,One-Time,Yes,4,Settled
+T0033,C202,M03,27-01-2026,03-02-2026,19,Android,6.1,1248, CARD ,Subscription,Yes,0,Settled
+T0233,C450,M08,16-04-2026,19-04-2026,26,Android,1.2,3522,  card,One-Time,Yes,1,Chargeback
+T0375,C601,M01,24-02-2026,25-02-2026,19,iOS,22.1,914,UPI,One-Time,Yes,0,Settled
+T0954,C527,M02,18-03-2026,20-03-2026,25,iOS,23,1263,card,One-Time,No,0,Settled
+T0763,C354,M01,31-03-2026,03-04-2026,21,iOS,2.9,1885,upi,One-Time,No,0,Settled
+T0352,C646,M02,31-05-2026,01-06-2026,34,Android,6.9,1479,Card ,Subscription,Yes,0,Settled
+T0454,C393,M02,25-02-2026,26-02-2026,31,Android,9.8,2657, CARD ,One-Time,Yes,0,Settled

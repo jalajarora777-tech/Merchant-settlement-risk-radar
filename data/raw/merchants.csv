@@ -1,0 +1,9 @@
+merchant_id,merchant_name,city,category,latitude,longitude
+M01,Kothrud Retail Hub,Pune,Electronics,18.5074,73.8077
+M02,Hadapsar Mart,Pune,Fashion,18.5089,73.9259
+M03,Malviya Nagar Store,Jaipur,Electronics,26.8549,75.8243
+M04,Vaishali Lifestyle,Jaipur,Home,26.9124,75.7433
+M05,Edappally Digital,Kochi,Electronics,10.0261,76.3125
+M06,Vijay Nagar Trends,Indore,Fashion,22.7533,75.8937
+M07,Gomti Nagar Plaza,Lucknow,Travel,26.8467,80.9462
+M08,Sitabuldi Central,Nagpur,Grocery,21.1458,79.0882

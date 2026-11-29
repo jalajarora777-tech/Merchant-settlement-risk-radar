@@ -1,0 +1,31 @@
+note_id,txn_id,note_text
+N001,T0002,Cardholder called bank saying card was stolen and OTP/2FA was never completed for this order.
+N002,T0004,Customer states courier tracking still shows stuck in transit after 12 days and parcel never arrived.
+N003,T0005,Page timed out during UPI checkout so buyer paid twice; charged two times for a single cart.
+N004,T0018,[No dispute note text provided]
+N005,T0025,Buyer uploaded photos showing damaged box and wrong color jacket delivered compared to listing.
+N006,T0037,"Order was cancelled within 10 minutes on merchant app, but refund credit never hit bank account."
+N007,T0026,"Customer bola maine ye transaction nahi kiya, bina OTP ke paisa kat gaya account se."
+N008,T0030,Merchant warehouse out of stock; shipment never dispatched and customer raised dispute.
+N009,T0031,"Spoke to merchant desk; ticket escalated to acquiring bank team, awaiting update."
+N010,T0072,Subscription auto-debited even after user disabled auto-pay mandate last month.
+N011,T0057,Customer claims unauthorized international IP login placed order without 2FA.
+N012,T0076,Delivery partner marked delivered but security desk confirmed no parcel received.
+N013,T0078,Double debit occurred during NetBanking gateway retry.
+N014,T0079,Received defective headphones; merchant support unresponsive for a week.
+N015,T0082,"Returned item picked up 10 days ago, refund still pending from merchant."
+N016,T0090,"Customer says family member ordered accidentally, wants cancellation."
+N017,T0092,Courier lost package in hub transit; merchant agreed to dispute.
+N018,T0094,Overcharged extra shipping fee not shown at checkout.
+N019,T0095,Phishing link led to unauthorized wallet transfer reported to cyber cell.
+N020,T0096,Cancelled subscription renewal billed twice on statement.
+N021,T0108,Box arrived empty with tampered seal; buyer filed chargeback.
+N022,T0138,Merchant promised instant refund on call but no ARN generated yet.
+N023,T0139,Customer unreachable on phone; bank dispute notice received.
+N024,T0140,Wrong size delivered twice even after exchange request.
+N025,T0174,Unrecognized charge on statement; customer denied making purchase.
+N026,T0178,Order delayed beyond festival deadline; buyer refused delivery and disputed.
+N027,T0182,Gateway timeout caused duplicate UPI collect request approval.
+N028,T0196,Refund initiated to closed card; customer raised bank dispute.
+N029,T0197,Product stopped working on day one; merchant refused replacement.
+N030,T0215,Awaiting merchant invoice copy for acquiring bank representation.
